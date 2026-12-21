@@ -1,0 +1,295 @@
+work,title,spring,fall,s_rate,f_rate,delta,change,s_cos,f_cos,sample,employers
+ML production,DS,50.0,19.0,24.9601,12.3185,-12.6416,-50.6473,35,17,main,2005
+ML production,MLE,89.0,89.0,44.4289,57.7023,13.2734,29.8755,61,62,main,2005
+ML production,AIE,30.0,21.0,14.976,13.6151,-1.3609,-9.0871,24,17,main,2005
+ML production,DA,0.0,0.0,0.0,0.0,0.0,,0,0,main,2005
+ML production,AE,0.0,0.0,0.0,0.0,0.0,,0,0,main,2005
+ML production,AS,7.0,5.0,3.4944,3.2417,-0.2527,-7.2318,3,2,main,2005
+Deep learning,DS,45.0,18.0,22.4641,11.6701,-10.7939,-48.0498,29,16,main,2005
+Deep learning,MLE,110.0,99.0,54.9121,64.1857,9.2735,16.888,66,58,main,2005
+Deep learning,AIE,21.0,16.0,10.4832,10.3734,-0.1098,-1.0472,16,14,main,2005
+Deep learning,DA,0.0,0.0,0.0,0.0,0.0,,0,0,main,2005
+Deep learning,AE,0.0,0.0,0.0,0.0,0.0,,0,0,main,2005
+Deep learning,AS,14.0,7.0,6.9888,4.5384,-2.4504,-35.0622,8,4,main,2005
+product,DS,74.0,34.0,36.9409,22.0436,-14.8973,-40.3275,49,31,main,2005
+product,MLE,23.0,12.0,11.4816,7.7801,-3.7015,-32.2389,16,9,main,2005
+product,AIE,9.0,5.0,4.4928,3.2417,-1.2511,-27.8469,7,4,main,2005
+product,DA,28.0,11.0,13.9776,7.1317,-6.8459,-48.9775,24,10,main,2005
+product,AE,9.0,2.0,4.4928,1.2967,-3.1961,-71.1388,9,2,main,2005
+product,AS,7.0,1.0,3.4944,0.6483,-2.8461,-81.4464,5,1,main,2005
+Experimentation,DS,113.0,66.0,56.4097,42.7905,-13.6193,-24.1435,66,49,main,2005
+Experimentation,MLE,13.0,14.0,6.4896,9.0768,2.5871,39.8659,12,9,main,2005
+Experimentation,AIE,10.0,3.0,4.992,1.945,-3.047,-61.0373,6,2,main,2005
+Experimentation,DA,24.0,16.0,11.9808,10.3734,-1.6074,-13.4163,17,10,main,2005
+Experimentation,AE,2.0,3.0,0.9984,1.945,0.9466,94.8133,2,3,main,2005
+Experimentation,AS,8.0,2.0,3.9936,1.2967,-2.6969,-67.5311,3,2,main,2005
+Prediction,DS,82.0,57.0,40.9345,36.9554,-3.9791,-9.7207,63,46,main,2005
+Prediction,MLE,25.0,20.0,12.48,12.9668,0.4868,3.9004,21,19,main,2005
+Prediction,AIE,10.0,7.0,4.992,4.5384,-0.4536,-9.0871,7,5,main,2005
+Prediction,DA,24.0,19.0,11.9808,12.3185,0.3376,2.8181,23,14,main,2005
+Prediction,AE,4.0,3.0,1.9968,1.945,-0.0518,-2.5934,4,3,main,2005
+Prediction,AS,2.0,1.0,0.9984,0.6483,-0.3501,-35.0622,1,1,main,2005
+Business analytics,DS,74.0,54.0,36.9409,35.0104,-1.9305,-5.226,45,43,main,2005
+Business analytics,MLE,1.0,0.0,0.4992,0.0,-0.4992,-100.0,1,0,main,2005
+Business analytics,AIE,6.0,5.0,2.9952,3.2417,0.2465,8.2296,6,4,main,2005
+Business analytics,DA,169.0,78.0,84.365,50.5705,-33.7945,-40.0575,118,60,main,2005
+Business analytics,AE,66.0,43.0,32.9473,27.8786,-5.0687,-15.3841,52,41,main,2005
+Business analytics,AS,0.0,2.0,0.0,1.2967,1.2967,inf,0,1,main,2005
+Applied AI,DS,58.0,46.0,28.9537,29.8237,0.87,3.0047,45,33,main,2005
+Applied AI,MLE,80.0,58.0,39.9361,37.6037,-2.3324,-5.8402,57,44,main,2005
+Applied AI,AIE,235.0,114.0,117.3123,73.9108,-43.4015,-36.9966,150,81,main,2005
+Applied AI,DA,9.0,11.0,4.4928,7.1317,2.6389,58.7367,5,8,main,2005
+Applied AI,AE,13.0,12.0,6.4896,7.7801,1.2905,19.8851,11,12,main,2005
+Applied AI,AS,7.0,7.0,3.4944,4.5384,1.044,29.8755,4,3,main,2005
+ML production,DS,122.0,72.0,60.9026,46.6805,-14.2221,-23.3522,88,53,at_least_one_signal,2005
+ML production,MLE,195.0,149.0,97.3442,96.6027,-0.7416,-0.7618,115,96,at_least_one_signal,2005
+ML production,AIE,88.0,60.0,43.9297,38.9004,-5.0293,-11.4485,61,48,at_least_one_signal,2005
+ML production,DA,3.0,2.0,1.4976,1.2967,-0.2009,-13.4163,3,1,at_least_one_signal,2005
+ML production,AE,7.0,3.0,3.4944,1.945,-1.5494,-44.3391,7,3,at_least_one_signal,2005
+ML production,AS,20.0,7.0,9.984,4.5384,-5.4456,-54.5436,10,4,at_least_one_signal,2005
+Deep learning,DS,102.0,54.0,50.9185,35.0104,-15.9082,-31.2424,69,40,at_least_one_signal,2005
+Deep learning,MLE,212.0,160.0,105.8307,103.7344,-2.0962,-1.9807,109,94,at_least_one_signal,2005
+Deep learning,AIE,49.0,39.0,24.4609,25.2853,0.8244,3.3703,38,31,at_least_one_signal,2005
+Deep learning,DA,6.0,3.0,2.9952,1.945,-1.0502,-35.0622,4,3,at_least_one_signal,2005
+Deep learning,AE,8.0,3.0,3.9936,1.945,-2.0486,-51.2967,1,2,at_least_one_signal,2005
+Deep learning,AS,21.0,10.0,10.4832,6.4834,-3.9998,-38.1545,12,7,at_least_one_signal,2005
+product,DS,74.0,34.0,36.9409,22.0436,-14.8973,-40.3275,49,31,at_least_one_signal,2005
+product,MLE,23.0,12.0,11.4816,7.7801,-3.7015,-32.2389,16,9,at_least_one_signal,2005
+product,AIE,9.0,5.0,4.4928,3.2417,-1.2511,-27.8469,7,4,at_least_one_signal,2005
+product,DA,28.0,11.0,13.9776,7.1317,-6.8459,-48.9775,24,10,at_least_one_signal,2005
+product,AE,9.0,2.0,4.4928,1.2967,-3.1961,-71.1388,9,2,at_least_one_signal,2005
+product,AS,7.0,1.0,3.4944,0.6483,-2.8461,-81.4464,5,1,at_least_one_signal,2005
+Experimentation,DS,182.0,118.0,90.8546,76.5041,-14.3505,-15.795,109,85,at_least_one_signal,2005
+Experimentation,MLE,76.0,63.0,37.9393,40.8454,2.9061,7.66,52,41,at_least_one_signal,2005
+Experimentation,AIE,59.0,35.0,29.4529,22.6919,-6.761,-22.9552,39,28,at_least_one_signal,2005
+Experimentation,DA,55.0,28.0,27.4561,18.1535,-9.3025,-33.8816,39,21,at_least_one_signal,2005
+Experimentation,AE,11.0,13.0,5.4912,8.4284,2.9372,53.4892,11,12,at_least_one_signal,2005
+Experimentation,AS,16.0,10.0,7.9872,6.4834,-1.5038,-18.8278,8,8,at_least_one_signal,2005
+Prediction,DS,216.0,136.0,107.8275,88.1743,-19.6532,-18.2265,144,93,at_least_one_signal,2005
+Prediction,MLE,109.0,84.0,54.4129,54.4606,0.0476,0.0876,73,63,at_least_one_signal,2005
+Prediction,AIE,58.0,54.0,28.9537,35.0104,6.0567,20.9186,42,42,at_least_one_signal,2005
+Prediction,DA,80.0,52.0,39.9361,33.7137,-6.2224,-15.5809,62,39,at_least_one_signal,2005
+Prediction,AE,25.0,21.0,12.48,13.6151,1.1351,9.0954,23,18,at_least_one_signal,2005
+Prediction,AS,16.0,9.0,7.9872,5.8351,-2.1522,-26.945,12,5,at_least_one_signal,2005
+Business analytics,DS,171.0,116.0,85.3634,75.2075,-10.1559,-11.8973,102,78,at_least_one_signal,2005
+Business analytics,MLE,31.0,19.0,15.4752,12.3185,-3.1568,-20.3989,25,15,at_least_one_signal,2005
+Business analytics,AIE,35.0,20.0,17.472,12.9668,-4.5052,-25.7854,28,15,at_least_one_signal,2005
+Business analytics,DA,200.0,104.0,99.8403,67.4274,-32.4129,-32.4647,137,78,at_least_one_signal,2005
+Business analytics,AE,93.0,60.0,46.4257,38.9004,-7.5253,-16.2093,72,55,at_least_one_signal,2005
+Business analytics,AS,6.0,4.0,2.9952,2.5934,-0.4018,-13.4163,1,3,at_least_one_signal,2005
+Applied AI,DS,135.0,94.0,67.3922,60.944,-6.4482,-9.5682,97,66,at_least_one_signal,2005
+Applied AI,MLE,177.0,116.0,88.3586,75.2075,-13.1512,-14.8838,103,85,at_least_one_signal,2005
+Applied AI,AIE,275.0,161.0,137.2804,104.3828,-32.8976,-23.9638,171,113,at_least_one_signal,2005
+Applied AI,DA,39.0,40.0,19.4688,25.9336,6.4648,33.2057,31,30,at_least_one_signal,2005
+Applied AI,AE,39.0,38.0,19.4688,24.6369,5.1681,26.5454,35,35,at_least_one_signal,2005
+Applied AI,AS,10.0,12.0,4.992,7.7801,2.7881,55.8506,7,8,at_least_one_signal,2005
+ML production,DS,44.0,17.0,21.9649,11.0218,-10.9431,-49.8208,33,15,dedup,2005
+ML production,MLE,79.0,81.0,39.4369,52.5156,13.0787,33.1635,59,59,dedup,2005
+ML production,AIE,30.0,20.0,14.976,12.9668,-2.0092,-13.4163,24,16,dedup,2005
+ML production,DA,0.0,0.0,0.0,0.0,0.0,,0,0,dedup,2005
+ML production,AE,0.0,0.0,0.0,0.0,0.0,,0,0,dedup,2005
+ML production,AS,7.0,2.0,3.4944,1.2967,-2.1977,-62.8927,3,2,dedup,2005
+Deep learning,DS,40.0,18.0,19.9681,11.6701,-8.2979,-41.556,29,16,dedup,2005
+Deep learning,MLE,101.0,97.0,50.4193,62.889,12.4697,24.7319,66,56,dedup,2005
+Deep learning,AIE,20.0,16.0,9.984,10.3734,0.3894,3.9004,15,14,dedup,2005
+Deep learning,DA,0.0,0.0,0.0,0.0,0.0,,0,0,dedup,2005
+Deep learning,AE,0.0,0.0,0.0,0.0,0.0,,0,0,dedup,2005
+Deep learning,AS,13.0,4.0,6.4896,2.5934,-3.8963,-60.0383,8,4,dedup,2005
+product,DS,71.0,34.0,35.4433,22.0436,-13.3997,-37.8061,48,31,dedup,2005
+product,MLE,23.0,12.0,11.4816,7.7801,-3.7015,-32.2389,16,9,dedup,2005
+product,AIE,8.0,5.0,3.9936,3.2417,-0.7519,-18.8278,7,4,dedup,2005
+product,DA,28.0,11.0,13.9776,7.1317,-6.8459,-48.9775,24,10,dedup,2005
+product,AE,8.0,2.0,3.9936,1.2967,-2.6969,-67.5311,8,2,dedup,2005
+product,AS,7.0,1.0,3.4944,0.6483,-2.8461,-81.4464,5,1,dedup,2005
+Experimentation,DS,107.0,64.0,53.4145,41.4938,-11.9208,-22.3174,64,48,dedup,2005
+Experimentation,MLE,13.0,14.0,6.4896,9.0768,2.5871,39.8659,12,9,dedup,2005
+Experimentation,AIE,9.0,3.0,4.4928,1.945,-2.5478,-56.7082,6,2,dedup,2005
+Experimentation,DA,22.0,13.0,10.9824,8.4284,-2.554,-23.2554,17,10,dedup,2005
+Experimentation,AE,1.0,3.0,0.4992,1.945,1.4458,289.6266,1,3,dedup,2005
+Experimentation,AS,8.0,2.0,3.9936,1.2967,-2.6969,-67.5311,3,2,dedup,2005
+Prediction,DS,78.0,53.0,38.9377,34.362,-4.5757,-11.7513,62,44,dedup,2005
+Prediction,MLE,25.0,20.0,12.48,12.9668,0.4868,3.9004,21,19,dedup,2005
+Prediction,AIE,10.0,7.0,4.992,4.5384,-0.4536,-9.0871,7,5,dedup,2005
+Prediction,DA,24.0,19.0,11.9808,12.3185,0.3376,2.8181,23,14,dedup,2005
+Prediction,AE,4.0,3.0,1.9968,1.945,-0.0518,-2.5934,4,3,dedup,2005
+Prediction,AS,2.0,1.0,0.9984,0.6483,-0.3501,-35.0622,1,1,dedup,2005
+Business analytics,DS,63.0,54.0,31.4497,35.0104,3.5607,11.3219,43,43,dedup,2005
+Business analytics,MLE,1.0,0.0,0.4992,0.0,-0.4992,-100.0,1,0,dedup,2005
+Business analytics,AIE,6.0,5.0,2.9952,3.2417,0.2465,8.2296,6,4,dedup,2005
+Business analytics,DA,157.0,74.0,78.3746,47.9772,-30.3974,-38.7848,116,59,dedup,2005
+Business analytics,AE,62.0,42.0,30.9505,27.2303,-3.7202,-12.0198,52,40,dedup,2005
+Business analytics,AS,0.0,1.0,0.0,0.6483,0.6483,inf,0,1,dedup,2005
+Applied AI,DS,55.0,44.0,27.4561,28.527,1.0709,3.9004,45,33,dedup,2005
+Applied AI,MLE,71.0,54.0,35.4433,35.0104,-0.4329,-1.2214,55,44,dedup,2005
+Applied AI,AIE,215.0,110.0,107.3283,71.3174,-36.0108,-33.5521,148,79,dedup,2005
+Applied AI,DA,6.0,10.0,2.9952,6.4834,3.4882,116.4592,5,8,dedup,2005
+Applied AI,AE,12.0,12.0,5.9904,7.7801,1.7897,29.8755,10,12,dedup,2005
+Applied AI,AS,7.0,3.0,3.4944,1.945,-1.5494,-44.3391,4,3,dedup,2005
+ML production,DS,15.0,5.0,7.488,3.2417,-4.2463,-56.7082,11,5,first_3000,2005
+ML production,MLE,26.0,29.0,12.9792,18.8019,5.8226,44.8612,19,21,first_3000,2005
+ML production,AIE,10.0,10.0,4.992,6.4834,1.4914,29.8755,9,7,first_3000,2005
+ML production,DA,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+ML production,AE,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+ML production,AS,5.0,0.0,2.496,0.0,-2.496,-100.0,2,0,first_3000,2005
+Deep learning,DS,17.0,6.0,8.4864,3.89,-4.5964,-54.1616,10,5,first_3000,2005
+Deep learning,MLE,29.0,46.0,14.4768,29.8237,15.3468,106.0094,21,26,first_3000,2005
+Deep learning,AIE,13.0,6.0,6.4896,3.89,-2.5996,-40.0575,9,6,first_3000,2005
+Deep learning,DA,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+Deep learning,AE,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+Deep learning,AS,6.0,1.0,2.9952,0.6483,-2.3469,-78.3541,3,1,first_3000,2005
+product,DS,39.0,19.0,19.4688,12.3185,-7.1504,-36.7273,28,18,first_3000,2005
+product,MLE,9.0,7.0,4.4928,4.5384,0.0456,1.0143,7,5,first_3000,2005
+product,AIE,2.0,3.0,0.9984,1.945,0.9466,94.8133,2,2,first_3000,2005
+product,DA,9.0,5.0,4.4928,3.2417,-1.2511,-27.8469,8,5,first_3000,2005
+product,AE,1.0,1.0,0.4992,0.6483,0.1491,29.8755,1,1,first_3000,2005
+product,AS,4.0,0.0,1.9968,0.0,-1.9968,-100.0,3,0,first_3000,2005
+Experimentation,DS,47.0,22.0,23.4625,14.2635,-9.199,-39.2072,31,19,first_3000,2005
+Experimentation,MLE,5.0,7.0,2.496,4.5384,2.0424,81.8257,5,4,first_3000,2005
+Experimentation,AIE,6.0,0.0,2.9952,0.0,-2.9952,-100.0,3,0,first_3000,2005
+Experimentation,DA,9.0,9.0,4.4928,5.8351,1.3423,29.8755,7,7,first_3000,2005
+Experimentation,AE,0.0,2.0,0.0,1.2967,1.2967,inf,0,2,first_3000,2005
+Experimentation,AS,7.0,0.0,3.4944,0.0,-3.4944,-100.0,2,0,first_3000,2005
+Prediction,DS,24.0,24.0,11.9808,15.5602,3.5793,29.8755,22,21,first_3000,2005
+Prediction,MLE,10.0,4.0,4.992,2.5934,-2.3987,-48.0498,9,4,first_3000,2005
+Prediction,AIE,3.0,5.0,1.4976,3.2417,1.7441,116.4592,3,3,first_3000,2005
+Prediction,DA,11.0,5.0,5.4912,3.2417,-2.2495,-40.9657,11,5,first_3000,2005
+Prediction,AE,2.0,0.0,0.9984,0.0,-0.9984,-100.0,2,0,first_3000,2005
+Prediction,AS,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+Business analytics,DS,16.0,21.0,7.9872,13.6151,5.6279,70.4616,16,18,first_3000,2005
+Business analytics,MLE,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+Business analytics,AIE,2.0,2.0,0.9984,1.2967,0.2983,29.8755,2,1,first_3000,2005
+Business analytics,DA,91.0,40.0,45.4273,25.9336,-19.4937,-42.9119,65,30,first_3000,2005
+Business analytics,AE,33.0,18.0,16.4736,11.6701,-4.8035,-29.1588,25,18,first_3000,2005
+Business analytics,AS,0.0,0.0,0.0,0.0,0.0,,0,0,first_3000,2005
+Applied AI,DS,22.0,15.0,10.9824,9.7251,-1.2573,-11.4485,18,12,first_3000,2005
+Applied AI,MLE,40.0,26.0,19.9681,16.8568,-3.1112,-15.5809,26,21,first_3000,2005
+Applied AI,AIE,142.0,74.0,70.8866,47.9772,-22.9094,-32.3184,96,54,first_3000,2005
+Applied AI,DA,1.0,1.0,0.4992,0.6483,0.1491,29.8755,1,1,first_3000,2005
+Applied AI,AE,4.0,5.0,1.9968,3.2417,1.2449,62.3444,4,5,first_3000,2005
+Applied AI,AS,4.0,3.0,1.9968,1.945,-0.0518,-2.5934,2,2,first_3000,2005
+ML production,DS,7.0,3.0,12.8088,5.2789,-7.5299,-58.7869,4,3,monthly,176
+ML production,MLE,24.0,33.0,43.9158,58.0679,14.1521,32.2255,16,19,monthly,176
+ML production,AIE,6.0,9.0,10.979,15.8367,4.8577,44.246,5,6,monthly,176
+ML production,DA,0.0,0.0,0.0,0.0,0.0,,0,0,monthly,176
+ML production,AE,0.0,0.0,0.0,0.0,0.0,,0,0,monthly,176
+ML production,AS,4.0,5.0,7.3193,8.7982,1.4789,20.205,1,2,monthly,176
+Deep learning,DS,11.0,4.0,20.1281,7.0385,-13.0896,-65.0313,5,4,monthly,176
+Deep learning,MLE,30.0,38.0,54.8948,66.8661,11.9713,21.8077,19,16,monthly,176
+Deep learning,AIE,7.0,4.0,12.8088,7.0385,-5.7702,-45.0491,2,3,monthly,176
+Deep learning,DA,0.0,0.0,0.0,0.0,0.0,,0,0,monthly,176
+Deep learning,AE,0.0,0.0,0.0,0.0,0.0,,0,0,monthly,176
+Deep learning,AS,2.0,6.0,3.6597,10.5578,6.8982,188.492,1,3,monthly,176
+product,DS,15.0,15.0,27.4474,26.3945,-1.0529,-3.836,10,12,monthly,176
+product,MLE,4.0,5.0,7.3193,8.7982,1.4789,20.205,3,4,monthly,176
+product,AIE,3.0,0.0,5.4895,0.0,-5.4895,-100.0,2,0,monthly,176
+product,DA,5.0,2.0,9.1491,3.5193,-5.6299,-61.5344,4,2,monthly,176
+product,AE,2.0,0.0,3.6597,0.0,-3.6597,-100.0,2,0,monthly,176
+product,AS,3.0,1.0,5.4895,1.7596,-3.7298,-67.9453,2,1,monthly,176
+Experimentation,DS,23.0,30.0,42.086,52.789,10.703,25.4313,13,18,monthly,176
+Experimentation,MLE,7.0,7.0,12.8088,12.3174,-0.4913,-3.836,6,4,monthly,176
+Experimentation,AIE,6.0,2.0,10.979,3.5193,-7.4597,-67.9453,2,1,monthly,176
+Experimentation,DA,4.0,1.0,7.3193,1.7596,-5.5597,-75.959,4,1,monthly,176
+Experimentation,AE,0.0,2.0,0.0,3.5193,3.5193,inf,0,2,monthly,176
+Experimentation,AS,7.0,1.0,12.8088,1.7596,-11.0491,-86.2623,2,1,monthly,176
+Prediction,DS,10.0,20.0,18.2983,35.1927,16.8944,92.328,8,16,monthly,176
+Prediction,MLE,7.0,6.0,12.8088,10.5578,-2.251,-17.5737,5,6,monthly,176
+Prediction,AIE,5.0,0.0,9.1491,0.0,-9.1491,-100.0,2,0,monthly,176
+Prediction,DA,6.0,11.0,10.979,19.356,8.377,76.3007,6,6,monthly,176
+Prediction,AE,2.0,2.0,3.6597,3.5193,-0.1404,-3.836,2,2,monthly,176
+Prediction,AS,0.0,1.0,0.0,1.7596,1.7596,inf,0,1,monthly,176
+Business analytics,DS,20.0,16.0,36.5965,28.1541,-8.4424,-23.0688,11,12,monthly,176
+Business analytics,MLE,0.0,0.0,0.0,0.0,0.0,,0,0,monthly,176
+Business analytics,AIE,3.0,1.0,5.4895,1.7596,-3.7298,-67.9453,3,1,monthly,176
+Business analytics,DA,43.0,25.0,78.6825,43.9908,-34.6917,-44.0907,27,18,monthly,176
+Business analytics,AE,21.0,9.0,38.4263,15.8367,-22.5896,-58.7869,12,9,monthly,176
+Business analytics,AS,0.0,0.0,0.0,0.0,0.0,,0,0,monthly,176
+Applied AI,DS,13.0,16.0,23.7877,28.1541,4.3664,18.3557,9,10,monthly,176
+Applied AI,MLE,20.0,20.0,36.5965,35.1927,-1.4038,-3.836,12,13,monthly,176
+Applied AI,AIE,56.0,36.0,102.4703,63.3468,-39.1234,-38.1803,30,22,monthly,176
+Applied AI,DA,1.0,2.0,1.8298,3.5193,1.6894,92.328,1,2,monthly,176
+Applied AI,AE,3.0,5.0,5.4895,8.7982,3.3087,60.2733,2,5,monthly,176
+Applied AI,AS,0.0,5.0,0.0,8.7982,8.7982,inf,0,2,monthly,176
+ML production,DS,110.0,111.0,20.3192,16.5546,-3.7646,-18.5275,66,77,all_sources,4443
+ML production,MLE,259.0,387.0,47.8425,57.7173,9.8748,20.6402,129,189,all_sources,4443
+ML production,AIE,66.0,152.0,12.1915,22.6693,10.4778,85.9433,49,79,all_sources,4443
+ML production,DA,0.0,2.0,0.0,0.2983,0.2983,inf,0,2,all_sources,4443
+ML production,AE,0.0,1.0,0.0,0.1491,0.1491,inf,0,1,all_sources,4443
+ML production,AS,19.0,12.0,3.5097,1.7897,-1.72,-49.0072,8,8,all_sources,4443
+Deep learning,DS,86.0,118.0,15.8859,17.5985,1.7126,10.7808,54,69,all_sources,4443
+Deep learning,MLE,414.0,499.0,76.4741,74.421,-2.0531,-2.6847,146,171,all_sources,4443
+Deep learning,AIE,49.0,92.0,9.0513,13.7209,4.6696,51.5907,40,61,all_sources,4443
+Deep learning,DA,0.0,0.0,0.0,0.0,0.0,,0,0,all_sources,4443
+Deep learning,AE,0.0,0.0,0.0,0.0,0.0,,0,0,all_sources,4443
+Deep learning,AS,72.0,24.0,13.2998,3.5794,-9.7205,-73.0872,14,16,all_sources,4443
+product,DS,238.0,173.0,43.9634,25.8013,-18.1621,-41.3119,105,104,all_sources,4443
+product,MLE,72.0,99.0,13.2998,14.7649,1.465,11.0155,38,39,all_sources,4443
+product,AIE,17.0,52.0,3.1402,7.7553,4.6151,146.965,13,23,all_sources,4443
+product,DA,45.0,32.0,8.3124,4.7725,-3.5399,-42.5859,35,24,all_sources,4443
+product,AE,13.0,6.0,2.4014,0.8948,-1.5065,-62.7361,11,4,all_sources,4443
+product,AS,15.0,7.0,2.7708,1.044,-1.7268,-62.322,7,5,all_sources,4443
+Experimentation,DS,313.0,244.0,57.8173,36.3902,-21.4271,-37.0601,140,140,all_sources,4443
+Experimentation,MLE,38.0,74.0,7.0194,11.0364,4.017,57.2277,24,35,all_sources,4443
+Experimentation,AIE,14.0,18.0,2.5861,2.6845,0.0984,3.8067,8,14,all_sources,4443
+Experimentation,DA,39.0,33.0,7.2041,4.9216,-2.2825,-31.6828,29,24,all_sources,4443
+Experimentation,AE,7.0,9.0,1.293,1.3423,0.0492,3.8067,5,5,all_sources,4443
+Experimentation,AS,17.0,13.0,3.1402,1.9388,-1.2014,-38.2588,8,10,all_sources,4443
+Prediction,DS,200.0,302.0,36.944,45.0403,8.0963,21.9152,134,156,all_sources,4443
+Prediction,MLE,87.0,125.0,16.0706,18.6425,2.5719,16.0037,44,75,all_sources,4443
+Prediction,AIE,19.0,36.0,3.5097,5.369,1.8594,52.9783,15,27,all_sources,4443
+Prediction,DA,51.0,56.0,9.4207,8.3519,-1.0689,-11.3459,42,42,all_sources,4443
+Prediction,AE,10.0,17.0,1.8472,2.5354,0.6882,37.2555,9,14,all_sources,4443
+Prediction,AS,10.0,4.0,1.8472,0.5966,-1.2506,-67.7046,6,4,all_sources,4443
+Business analytics,DS,208.0,311.0,38.4218,46.3826,7.9609,20.7196,116,147,all_sources,4443
+Business analytics,MLE,3.0,8.0,0.5542,1.1931,0.639,115.3028,3,7,all_sources,4443
+Business analytics,AIE,11.0,16.0,2.0319,2.3862,0.3543,17.4379,11,14,all_sources,4443
+Business analytics,DA,339.0,390.0,62.6201,58.1647,-4.4554,-7.115,209,211,all_sources,4443
+Business analytics,AE,118.0,122.0,21.797,18.1951,-3.6019,-16.5246,84,88,all_sources,4443
+Business analytics,AS,2.0,3.0,0.3694,0.4474,0.078,21.1078,1,2,all_sources,4443
+Applied AI,DS,147.0,245.0,27.1538,36.5394,9.3855,34.5642,96,131,all_sources,4443
+Applied AI,MLE,228.0,358.0,42.1162,53.3922,11.276,26.7737,122,173,all_sources,4443
+Applied AI,AIE,442.0,735.0,81.6462,109.6181,27.9718,34.2598,255,343,all_sources,4443
+Applied AI,DA,13.0,31.0,2.4014,4.6233,2.222,92.5304,9,21,all_sources,4443
+Applied AI,AE,20.0,30.0,3.6944,4.4742,0.7798,21.1078,15,27,all_sources,4443
+Applied AI,AS,42.0,26.0,7.7582,3.8776,-3.8806,-50.019,10,16,all_sources,4443
+ML production,DS,50.0,19.0,23.4137,11.579,-11.8347,-50.546,35,17,including_lever,2132
+ML production,MLE,89.0,97.0,41.6764,59.1139,17.4375,41.8402,61,68,including_lever,2132
+ML production,AIE,30.0,21.0,14.0482,12.7979,-1.2504,-8.9006,24,17,including_lever,2132
+ML production,DA,0.0,0.0,0.0,0.0,0.0,,0,0,including_lever,2132
+ML production,AE,0.0,0.0,0.0,0.0,0.0,,0,0,including_lever,2132
+ML production,AS,7.0,5.0,3.2779,3.0471,-0.2308,-7.0414,3,2,including_lever,2132
+Deep learning,DS,45.0,18.0,21.0723,10.9696,-10.1028,-47.9432,29,16,including_lever,2132
+Deep learning,MLE,110.0,106.0,51.5102,64.5987,13.0885,25.4096,66,61,including_lever,2132
+Deep learning,AIE,21.0,17.0,9.8338,10.3602,0.5264,5.353,16,15,including_lever,2132
+Deep learning,DA,0.0,0.0,0.0,0.0,0.0,,0,0,including_lever,2132
+Deep learning,AE,0.0,0.0,0.0,0.0,0.0,,0,0,including_lever,2132
+Deep learning,AS,14.0,7.0,6.5558,4.266,-2.2899,-34.929,8,4,including_lever,2132
+product,DS,75.0,36.0,35.1206,21.9392,-13.1814,-37.5318,50,33,including_lever,2132
+product,MLE,23.0,16.0,10.7703,9.7507,-1.0196,-9.4664,16,11,including_lever,2132
+product,AIE,9.0,5.0,4.2145,3.0471,-1.1674,-27.6989,7,4,including_lever,2132
+product,DA,28.0,11.0,13.1117,6.7036,-6.408,-48.8728,24,10,including_lever,2132
+product,AE,9.0,2.0,4.2145,1.2188,-2.9956,-71.0796,9,2,including_lever,2132
+product,AS,7.0,1.0,3.2779,0.6094,-2.6685,-81.4083,5,1,including_lever,2132
+Experimentation,DS,114.0,67.0,53.3833,40.8313,-12.552,-23.513,67,50,including_lever,2132
+Experimentation,MLE,13.0,18.0,6.0876,10.9696,4.882,80.1966,12,11,including_lever,2132
+Experimentation,AIE,10.0,3.0,4.6827,1.8283,-2.8545,-60.9574,6,2,including_lever,2132
+Experimentation,DA,24.0,16.0,11.2386,9.7507,-1.4878,-13.2387,17,10,including_lever,2132
+Experimentation,AE,2.0,3.0,0.9365,1.8283,0.8917,95.213,2,3,including_lever,2132
+Experimentation,AS,9.0,2.0,4.2145,1.2188,-2.9956,-71.0796,4,2,including_lever,2132
+Prediction,DS,82.0,58.0,38.3985,35.3465,-3.052,-7.9483,63,47,including_lever,2132
+Prediction,MLE,25.0,21.0,11.7069,12.7979,1.091,9.3193,21,20,including_lever,2132
+Prediction,AIE,10.0,7.0,4.6827,4.266,-0.4168,-8.9006,7,5,including_lever,2132
+Prediction,DA,24.0,19.0,11.2386,11.579,0.3404,3.0291,23,14,including_lever,2132
+Prediction,AE,4.0,3.0,1.8731,1.8283,-0.0448,-2.3935,4,3,including_lever,2132
+Prediction,AS,2.0,1.0,0.9365,0.6094,-0.3271,-34.929,1,1,including_lever,2132
+Business analytics,DS,74.0,56.0,34.6523,34.1276,-0.5247,-1.5142,45,45,including_lever,2132
+Business analytics,MLE,1.0,0.0,0.4683,0.0,-0.4683,-100.0,1,0,including_lever,2132
+Business analytics,AIE,6.0,5.0,2.8096,3.0471,0.2375,8.4517,6,4,including_lever,2132
+Business analytics,DA,169.0,81.0,79.1384,49.3632,-29.7752,-37.6243,118,63,including_lever,2132
+Business analytics,AE,66.0,46.0,30.9061,28.0334,-2.8727,-9.295,52,44,including_lever,2132
+Business analytics,AS,0.0,2.0,0.0,1.2188,1.2188,inf,0,1,including_lever,2132
+Applied AI,DS,58.0,46.0,27.1599,28.0334,0.8735,3.2161,45,33,including_lever,2132
+Applied AI,MLE,84.0,64.0,39.3351,39.003,-0.3321,-0.8442,60,47,including_lever,2132
+Applied AI,AIE,241.0,119.0,112.8541,72.5212,-40.333,-35.739,154,85,including_lever,2132
+Applied AI,DA,9.0,11.0,4.2145,6.7036,2.4892,59.0624,5,8,including_lever,2132
+Applied AI,AE,13.0,13.0,6.0876,7.9225,1.8349,30.142,11,13,including_lever,2132
+Applied AI,AS,7.0,7.0,3.2779,4.266,0.988,30.142,4,3,including_lever,2132

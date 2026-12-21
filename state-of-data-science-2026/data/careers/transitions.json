@@ -1,0 +1,84 @@
+{
+  "title": "Where Data Scientists and Data Analysts moved next, January–July 2019–2025",
+  "topic": "Data science",
+  "start": "2019-01-01",
+  "endExclusive": "2025-08-01",
+  "clock": "Destination start year, January–July only",
+  "methodology": "The State of Data Science 2026, Chapter 3",
+  "source": "Skillenai career histories",
+  "license": "Free to download and cite. No additional reuse rights granted.",
+  "methods": "We used month-dated roles in 808,001 profiles selected for recent US technology headlines. Earlier jobs may be outside the US. The next role must start within zero to six months of a known end date and belong to another role family.\nCount the first qualifying move per person, origin and year. Exclude internships and ambiguous start dates. Divide each destination count by total in that row. External moves are included in all moves.\nExample: In January–July 2025, 30 of 344 qualifying Data Scientist moves went to AI Engineer (8.7%).",
+  "flags": [
+    "Only January through July of each year is covered. Unreported outcomes and long gaps are excluded. Selected destinations do not exhaust the total."
+  ],
+  "dictionary": {
+    "origin": "Role before the move.",
+    "sample": "all includes internal changes. external requires a different recorded employer.",
+    "year": "Start year of the next role, January through July only.",
+    "total": "All qualifying moves in this group, including other destinations.",
+    "MLE": "Moves to ML Engineer.",
+    "AI": "Moves to AI Engineer.",
+    "DS": "Moves to Data Scientist.",
+    "AE": "Moves to Analytics Engineer.",
+    "DE": "Moves to Data Engineer.",
+    "SWE": "Moves to Software Engineer or Developer.",
+    "DA": "Moves to Data Analyst."
+  },
+  "units": "Origin × sample × year",
+  "presentation": {
+    "heading": "Compare recorded moves into engineering, analytics and data science roles, including a separate sample of employer changes.",
+    "caption": "All qualifying moves, January–July in each year. The download also isolates employer changes.",
+    "related": [],
+    "columns": [
+      {
+        "field": "origin",
+        "title": "From",
+        "format": "text"
+      },
+      {
+        "field": "year",
+        "title": "Year",
+        "format": "number"
+      },
+      {
+        "field": "total",
+        "title": "Moves",
+        "format": "number"
+      },
+      {
+        "field": "AI",
+        "title": "AI Engineer",
+        "format": "number"
+      },
+      {
+        "field": "MLE",
+        "title": "ML Engineer",
+        "format": "number"
+      },
+      {
+        "field": "AE",
+        "title": "Analytics Engineer",
+        "format": "number"
+      }
+    ]
+  },
+  "previewFilter": {
+    "sample": [
+      "all"
+    ]
+  },
+  "rows": 28,
+  "types": {
+    "origin": "string",
+    "sample": "string",
+    "year": "int",
+    "total": "int",
+    "MLE": "int",
+    "AI": "int",
+    "DS": "int",
+    "AE": "int",
+    "DE": "int",
+    "SWE": "int",
+    "DA": "int"
+  }
+}

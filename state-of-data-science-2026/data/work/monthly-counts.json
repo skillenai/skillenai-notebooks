@@ -1,0 +1,106 @@
+{
+  "title": "Monthly demand for ML, AI, experimentation and analytics skills across six US data roles, 2026",
+  "topic": "Data science",
+  "start": "2026-03-01",
+  "endExclusive": "2026-12-01",
+  "clock": "Index month",
+  "methodology": "The State of Data Science 2026, Chapter 4",
+  "source": "Skillenai US job index",
+  "license": "Free to download and cite. No additional reuse rights granted.",
+  "methods": "US job ads at 2,005 recurring Greenhouse and Ashby employers. Count descriptions with at least 100 characters by title. Specialties overlap. The primary test requires two distinct signal families.\nCompare April–June with September–November 2026. Sum matching counts across selected titles and months. Divide by all indexed ads, counting the denominator only once per month. Multiply by 10,000.\nExample: For ML production across DS, MLE and AIE, spring gives 169 / 20,032 and fall gives 129 / 15,424, or 84.4 and 83.6 per 10,000.",
+  "flags": [
+    "March includes the initial backlog. Use it only for diagnostics. Dates reflect indexing, and seasonal effects remain possible."
+  ],
+  "dictionary": {
+    "m": "Calendar month in 2026 when the ad entered the index.",
+    "r": "DS = Data Scientist, MLE = ML Engineer, AIE = AI Engineer, AS = Applied Scientist, DA = Data Analyst, AE = Analytics Engineer.",
+    "All": "Eligible descriptions for this title.",
+    "Experimentation": "Ads with at least two distinct Experimentation signal families.",
+    "Prediction": "Ads with at least two distinct Prediction signal families.",
+    "Business analytics": "Ads with at least two distinct Business analytics signal families.",
+    "Applied AI": "Ads with at least two distinct Applied AI signal families.",
+    "ML production": "Ads with at least two distinct ML production signal families.",
+    "Deep learning": "Ads with at least two distinct Deep learning signal families.",
+    "product": "Experimentation with product or user context.",
+    "causal": "Testing or causal terms.",
+    "direct": "Predictive work beyond algorithm names.",
+    "buildai": "Retrieval, agent or prompt tools.",
+    "agents": "Agent mentions.",
+    "report": "Visualization or BI tools.",
+    "hybrid": "Both experimentation and applied AI.",
+    "denominator": "All indexed ads in the panel this month, repeated across titles. Count once per month."
+  },
+  "units": "Month × title",
+  "presentation": {
+    "heading": "Compare production ML, deep learning, prediction, experimentation, business analytics and applied AI in postings for Data Scientists, Data Analysts, Applied Scientists, ML Engineers, AI Engineers and Analytics Engineers.",
+    "caption": "Three of six titles in April–June and September–November 2026. Count all ads only once per month.",
+    "related": [],
+    "columns": [
+      {
+        "field": "m",
+        "title": "Month",
+        "format": "number"
+      },
+      {
+        "field": "r",
+        "title": "Title",
+        "format": "text"
+      },
+      {
+        "field": "All",
+        "title": "All",
+        "format": "number"
+      },
+      {
+        "field": "ML production",
+        "title": "ML production",
+        "format": "number"
+      },
+      {
+        "field": "product",
+        "title": "Product experiments",
+        "format": "number"
+      },
+      {
+        "field": "denominator",
+        "title": "Panel ads",
+        "format": "number"
+      }
+    ]
+  },
+  "previewFilter": {
+    "m": [
+      4,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "r": [
+      "DS",
+      "MLE",
+      "AIE"
+    ]
+  },
+  "rows": 54,
+  "types": {
+    "m": "int",
+    "r": "string",
+    "All": "int",
+    "Experimentation": "int",
+    "Prediction": "int",
+    "Business analytics": "int",
+    "Applied AI": "int",
+    "ML production": "int",
+    "Deep learning": "int",
+    "product": "int",
+    "causal": "int",
+    "direct": "int",
+    "buildai": "int",
+    "agents": "int",
+    "report": "int",
+    "hybrid": "int",
+    "denominator": "float"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title": "LLM evaluation and agent prototyping in US job ads across seven AI and data titles, 2026",
+  "topic": "Data science",
+  "start": "2026-04-01",
+  "endExclusive": "2026-12-01",
+  "clock": "Index month",
+  "methodology": "The State of Data Science 2026, Chapter 7",
+  "source": "Skillenai US job index",
+  "license": "Free to download and cite. No additional reuse rights granted.",
+  "methods": "We classified 13,624 US descriptions of at least 100 characters from April through November 2026. Each ad belongs to one title group. Applied AI Engineer takes precedence over forward deployment, Data Scientist, ML Engineer and other Applied AI titles.\nCount evaluation terms near model or agent references, or prototyping terms near agents with a model or agent reference. Exclude explicit training language from the main measure. Flags can overlap.\nExample: 223 of 478 Applied AI Engineer descriptions matched (46.7%).",
+  "flags": [
+    "Title rules differ from the six-title specialty study. Do not add the two samples together."
+  ],
+  "dictionary": {
+    "r": "AIE = other AI Engineer, AS = Applied Scientist, DS = Data Scientist, FDE = Forward Deployed Engineer, MLE = ML Engineer. Applied AI variants are separate from the exact phrase.",
+    "closeeval": "Evaluation terms near a model or agent cue.",
+    "closeproto": "Prototyping near agent terms with model or agent context.",
+    "tr": "Explicit training language.",
+    "focus": "Either task without training language.",
+    "pure": "Focus excluding fine-tuning and related terms.",
+    "bothclose": "Both tasks without training language.",
+    "n": "Eligible descriptions in this title group.",
+    "share": "Focus divided by n, as a fraction."
+  },
+  "units": "Title group",
+  "presentation": {
+    "heading": "Find which job titles account for the most model evaluation and agent prototyping work, and which have the highest match rates.",
+    "caption": "All seven groups, April–November 2026. Match rate uses eligible descriptions within each title.",
+    "related": [],
+    "columns": [
+      {
+        "field": "r",
+        "title": "Title",
+        "format": "text"
+      },
+      {
+        "field": "n",
+        "title": "Descriptions",
+        "format": "number"
+      },
+      {
+        "field": "focus",
+        "title": "Matches",
+        "format": "number"
+      },
+      {
+        "field": "share",
+        "title": "Match rate",
+        "format": "percent"
+      }
+    ]
+  },
+  "previewFilter": {},
+  "rows": 7,
+  "types": {
+    "r": "string",
+    "closeeval": "int",
+    "closeproto": "int",
+    "tr": "int",
+    "focus": "int",
+    "pure": "int",
+    "bothclose": "int",
+    "n": "int",
+    "share": "float"
+  }
+}
