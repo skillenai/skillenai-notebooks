@@ -1,0 +1,17 @@
+sample,period,measure,unit,DA,AE
+2132 employers,spring,ads,count,252,117
+2132 employers,fall,ads,count,143,79
+2132 employers,spring,agent mentions,count,22,
+2132 employers,fall,agent mentions,count,26,
+143 employers cutting DA,fall minus spring,net ads,count,-202,-22
+143 employers cutting DA,fall minus spring,employers increasing ads,count,0,9
+143 employers cutting DA,fall minus spring,gross gains,count,0,9
+source dated,fall,ads with text,count,982,297
+source dated,fall,SQL,percent,73.7,92.9
+source dated,fall,Python,percent,55.5,72.7
+source dated,fall,dashboards,percent,59.7,52.9
+source dated,fall,Tableau or Power BI,percent,49.7,37.4
+source dated,fall,data or dimensional modeling,percent,15.3,61.6
+source dated,fall,dbt,percent,11.0,65.3
+source dated,fall,agents,percent,6.8,26.6
+36 shared employers,fall,mean dbt share,percent,21.5,51.1

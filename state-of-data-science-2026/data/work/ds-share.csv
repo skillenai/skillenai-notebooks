@@ -1,0 +1,29 @@
+work,earlier,later,low,high,rule
+product,69.8,66.7,-19.2,13.7,one
+Experimentation,57.4,54.6,-12.9,7.9,one
+ML production,30.1,25.6,-12.9,4.0,one
+Deep learning,28.1,21.3,-15.2,1.3,one
+Applied AI,23.0,25.3,-4.6,9.5,one
+Business analytics,72.2,74.8,-8.5,13.4,one
+Prediction,56.4,49.6,-15.7,1.9,one
+product,69.8,66.7,-19.2,13.7,two
+Experimentation,83.1,79.5,-17.4,10.9,two
+ML production,29.6,14.7,-26.3,-2.9,two
+Deep learning,25.6,13.5,-22.6,-1.1,two
+Applied AI,15.5,21.1,-2.9,14.3,two
+Business analytics,91.4,91.5,-9.8,9.7,two
+Prediction,70.1,67.9,-17.0,12.1,two
+product,69.6,66.7,-19.4,13.7,dedup
+Experimentation,82.9,79.0,-18.4,10.9,dedup
+ML production,28.8,14.4,-25.6,-2.9,dedup
+Deep learning,24.8,13.7,-21.6,-0.6,dedup
+Applied AI,16.1,21.2,-3.1,13.5,dedup
+Business analytics,90.0,91.5,-9.0,11.2,dedup
+Prediction,69.0,66.2,-18.2,12.0,dedup
+product,78.0,65.5,-35.7,12.9,fixed
+Experimentation,81.0,75.9,-29.2,22.2,fixed
+ML production,29.4,11.4,-35.5,-0.4,fixed
+Deep learning,28.8,10.3,-36.9,0.4,fixed
+Applied AI,10.8,13.0,-5.5,10.5,fixed
+Business analytics,88.9,91.3,-19.1,23.5,fixed
+Prediction,64.9,72.7,-15.9,31.3,fixed
