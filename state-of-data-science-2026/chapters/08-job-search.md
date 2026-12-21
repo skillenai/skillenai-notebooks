@@ -20,7 +20,7 @@ These are search suggestions. Some suggested titles extend beyond the measured g
 
 Consider two ads that mention PyTorch. One asks the hire to choose model architectures and run training experiments. The other asks them to make an inference service meet a latency budget. A shared framework says little about which result the person will own.
 
-An earlier [Skillenai comparison of frequently requested skills](https://skillenai.com/2026/05/05/ai-engineer-is-the-longest-jump-from-data-scientist-skill-stack-map) illustrates the distinction. Of the 30 leading Data Scientist skills, 14 also appeared in the Applied Scientist top 30, 13 in ML Engineer and eight in AI Engineer. Excluding Amazon moved the Applied Scientist overlap to 15. That snapshot measures overlap between lists, not a candidate's probability of being hired. The [underlying counts](../../ds-transition/role_skills.json) allow readers to inspect the individual skills.
+An earlier [Skillenai comparison of frequently requested skills](https://skillenai.com/2026/05/05/ai-engineer-is-the-longest-jump-from-data-scientist-skill-stack-map) illustrates the distinction. Of the 30 leading Data Scientist skills, 14 also appeared in the Applied Scientist top 30, 13 in ML Engineer and eight in AI Engineer. Excluding Amazon moved the Applied Scientist overlap to 15. That snapshot measures overlap between lists, not a candidate's probability of being hired. The [underlying counts](https://github.com/skillenai/skillenai-notebooks/blob/7002b87c3ee82cc6a4357ca5c97a3ab6c5cedd03/ds-transition/role_skills.json) allow readers to inspect the individual skills.
 
 For a model builder, Applied Scientist may therefore be worth a closer look even if AI Engineer is growing faster. For someone who enjoys evaluating unpredictable systems, a familiar title may hide the more interesting opening.
 
@@ -46,4 +46,4 @@ Until then, three observations are useful enough to act on.
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Data guide](../data/README.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Data guide](../data/README.md)

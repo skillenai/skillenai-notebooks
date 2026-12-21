@@ -60,4 +60,4 @@ An employer can retain a team of 30 and advertise one opening this year after ad
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Next chapter](02-employers.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Next chapter](02-employers.md)

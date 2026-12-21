@@ -21,7 +21,8 @@ for page in ROOT.rglob("*.md"):
         if not href.startswith(("https://", "http://", "#")):
             assert (page.parent / href.split("#")[0]).is_file(), (page, href)
 for key in data:
-    assert f"({key}.csv)" in (ROOT / "data/README.md").read_text(encoding="utf-8"), key
+    assert (f"({key}.csv)" in (ROOT / "data/README.md").read_text(encoding="utf-8")
+            or f"(data/{key}.csv)" in (ROOT / "README.md").read_text(encoding="utf-8")), key
 
 indicators = data["market/monthly-indicators"]
 for year, total in [(2025, 112410), (2026, 97958)]:

@@ -6,10 +6,10 @@ Run from the report directory with Python 3.10 or later.
 
 ```sh
 python3 -B analysis/verify.py
-python3 -B analysis/figures.py
+python3 -B analysis/figures.py /path/to/Quicksand-VariableFont_wght.ttf
 ```
 
-The first command uses only the standard library. The second requires Matplotlib and redraws continuity and transitions. The other four figures are saved renders. Their underlying observations appear in the monthly indicators, work, skills and Applied AI tables.
+The first command uses the Python standard library. The second renders all six figures from the aggregate CSVs using Matplotlib, fontTools and the [Quicksand variable font](https://fonts.google.com/specimen/Quicksand).
 
 ## Three questions, three text rules
 

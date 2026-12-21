@@ -41,7 +41,7 @@ The combined ML and AI engineering share rose from 11.5% to 16.3%. Almost all th
 
 What if the move was simply a new title inside the same company? Restricting to different recorded employer identifiers leaves 13 AI engineering moves out of 208 in 2023 and 26 out of 252 in 2025. The direction survives, although company aliases and reorganizations can introduce errors.
 
-There is a second way to ask the question. Start with **AI Engineers** and look back. In an earlier [Skillenai analysis](../../ai-engineer-talent-flows/README.md), 42 of 333 incoming cross-role moves came from Data Scientist, compared with 73 from Software Engineer and 46 from ML Engineer. That earlier study used a broader AI family and different coverage. Its 13% is a share of arrivals. The 8.7% above is a share of departures with a recorded destination.
+There is a second way to ask the question. Start with **AI Engineers** and look back. In an earlier [Skillenai analysis](https://github.com/skillenai/skillenai-notebooks/blob/7002b87c3ee82cc6a4357ca5c97a3ab6c5cedd03/ai-engineer-talent-flows/README.md), 42 of 333 incoming cross-role moves came from Data Scientist, compared with 73 from Software Engineer and 46 from ML Engineer. That earlier study used a broader AI family and different coverage. Its 13% is a share of arrivals. The 8.7% above is a share of departures with a recorded destination.
 
 ## The missing rows matter
 
@@ -51,4 +51,4 @@ A data scientist who lost a job, took a year off, entered a field outside our sa
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Next chapter](04-specialties.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Next chapter](04-specialties.md)

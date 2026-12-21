@@ -1,6 +1,8 @@
 # Data guide
 
-[Report](../README.md) · [Methods](../methods.md) · [Analysis](../analysis/README.md)
+## Supporting tables
+
+These 27 CSVs document individual comparisons, alternative samples and sensitivity checks. Use them to trace a chapter’s calculations. Cite the report, table name and observation window. Where a table draws on another publisher’s series, its original terms apply.
 
 Each file is a UTF-8 CSV with one header row. Empty cells indicate unavailable, unmeasured or undefined values. Zero means zero observed matches. Some integer counts are stored with a decimal suffix. Rates per 10,000, percentage points and fractions are distinct units.
 
@@ -22,13 +24,12 @@ Each file is a UTF-8 CSV with one header row. Empty cells indicate unavailable, 
 ## Career evidence · Chapters 3 and 6
 
 - [Career starts](careers/career-starts.csv) counts people once per title group per year. A person can appear in several columns.
-- [Transitions](careers/transitions.csv) counts qualifying departures. Divide the destination count by total for that origin, sample and year. Named destinations are a subset. External moves are also included in the full sample.
 
 ## Work across titles · Chapter 4
 
 | File | Contents and units |
 |---|---|
-| [Monthly](work/monthly-counts.csv) and [period counts](work/period-counts.csv) | All counts eligible descriptions for the title. Denominator counts every indexed ad in the panel and repeats by title. Sum it only once per window. March is diagnostic. |
+| [Period counts](work/period-counts.csv) | All counts eligible descriptions for the title. Denominator counts every indexed ad in the panel and repeats by title. Count it only once per window. |
 | [Rates](work/rates.csv) | Spring and fall counts, s_rate and f_rate per 10,000, delta in rate units, change in relative percent, s_cos and f_cos advertising employers, lo and hi for delta, fixed_mix for the reweighted rate change. sim_lo and sim_hi are illustrative 99.75% limits based on 20 tests. They do not cover every comparison simultaneously. |
 | [Sensitivity](work/sensitivity.csv) | Same rate units. Sample varies the platform set, signal threshold, employer continuity, deduplication or text length. first_3000 requires descriptions at least that long. monthly requires all six comparison months. |
 | [DS share](work/ds-share.csv) | DS percent among DS, MLE and AIE ads matching the work. Low and high refer to percentage-point changes. Rules use one or two cues, deduplicated text or fixed employer mix. |
@@ -43,7 +44,7 @@ The six specialty columns overlap. Additional flags cover experimentation with p
 - [Employer groups](skills/company-groups.csv) counts April–November descriptions and matches by employer group. Narrow uses testing or causal language. Product requires experimentation and product context. Platforms exclude the six core companies.
 - [Matched ads](skills/matched-jobs.csv), [matched histories](skills/matched-profiles.csv) and [AI within experimentation](skills/experiments-with-ai.csv) give raw percentages and adjusted percentages (adj). Change and interval endpoints are percentage points after weighting. Equal is the change weighting employers equally. Historical windows cover 2019–21 and 2023–25.
 
-The [text rules](../analysis/dsflavor.py) define broad experimentation (exp), A/B or split testing (ab), testing or causal language (strict), experimentation with product context (prodexp), machine learning (ml), deep learning (deep), generative AI or agents (gen), agents alone (agents), SQL, Python and dashboards or BI tools (bi).
+The [text rules](https://github.com/skillenai/skillenai-notebooks/blob/7002b87c3ee82cc6a4357ca5c97a3ab6c5cedd03/state-of-data-science-2026/analysis/dsflavor.py) define broad experimentation (exp), A/B or split testing (ab), testing or causal language (strict), experimentation with product context (prodexp), machine learning (ml), deep learning (deep), generative AI or agents (gen), agents alone (agents), SQL, Python and dashboards or BI tools (bi).
 
 ## Applied AI · Chapter 7
 
@@ -52,7 +53,7 @@ Here AIE excludes separately assigned Applied AI Engineer, Applied AI variant an
 | File | Contents and units |
 |---|---|
 | [Title months](applied-ai/title-monthly.csv) and [periods](applied-ai/title-periods.csv) | Contiguous Applied AI Engineer phrase, including ads without text. Labs combines OpenAI and Anthropic. Unique descriptions and titles count distinct normalized employer and text pairs within the row's window. Distinct counts cannot be summed across months. |
-| [Work by title](applied-ai/work-by-title.csv), [monthly work](applied-ai/work-monthly.csv) and [lab split](applied-ai/labs.csv) | Counts among n usable descriptions. Share is focus divided by n as a fraction. The lab file restricts to the contiguous phrase. |
+| [Monthly work](applied-ai/work-monthly.csv) and [lab split](applied-ai/labs.csv) | Counts among n usable descriptions. Share is focus divided by n as a fraction. The lab file restricts to the contiguous phrase. |
 | [Paired employers](applied-ai/paired-employers.csv) | Employers with both titles outside the two labs. Applied, other and their difference are means or differences on a 0–1 scale. Multiply by 100 for percentages or percentage points. |
 | [Rates](applied-ai/rates.csv) | Consistent and all-source recurring panels. Counts and rates per 10,000 total ads. Lower and upper bound the rate difference. focus_dedup retains the earliest normalized description per employer in the study. |
 | [Career starts](applied-ai/career-starts.csv) | Month-dated position starts under the split title definitions. |

@@ -55,4 +55,4 @@ The strongest conclusion concerns **where** to find experimentation. We have les
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Next chapter](06-analysts.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Next chapter](06-analysts.md)

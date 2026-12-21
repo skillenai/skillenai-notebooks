@@ -54,4 +54,4 @@ That observation cannot show that four additional ads mentioning agents explain 
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Next chapter](07-applied-ai.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Next chapter](07-applied-ai.md)

@@ -1,7 +1,5 @@
 # Methods and evidence limits
 
-[Report](README.md) · [Data dictionary](data/README.md) · [Classification and checks](analysis/README.md)
-
 **December 2026 edition.** We approached the question of falling demand in three steps. First, compare the title with a broader market. Second, follow the same employers and look for similar responsibilities under neighboring titles. Third, check whether reported career moves point in a compatible direction. Each step can weaken an explanation. None directly observes a company replacing an opening or a worker.
 
 ## Which comparison answers which question?
@@ -49,7 +47,7 @@ The skill and specialty tables count positions, allowing multiple roles per pers
 
 ## What the language can establish
 
-Descriptions require at least 100 characters for the main skill studies. The [classification guide](analysis/README.md) distinguishes a mention, multiple independent cues and nearby terms describing a task. Repeated job templates, qualifications, marketing copy and longer descriptions can all increase matches. We have no hand-labeled accuracy benchmark. A missing term cannot establish that a team never performs the work.
+Descriptions require at least 100 characters for the main skill studies. The [classification guide](https://github.com/skillenai/skillenai-notebooks/blob/7002b87c3ee82cc6a4357ca5c97a3ab6c5cedd03/state-of-data-science-2026/analysis/README.md) distinguishes a mention, multiple independent cues and nearby terms describing a task. Repeated job templates, qualifications, marketing copy and longer descriptions can all increase matches. We have no hand-labeled accuracy benchmark. A missing term cannot establish that a team never performs the work.
 
 ## Uncertainty
 

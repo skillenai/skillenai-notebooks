@@ -44,4 +44,4 @@ For a job seeker, the practical difference is a shorter list of employers with a
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Next chapter](03-careers.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Next chapter](03-careers.md)

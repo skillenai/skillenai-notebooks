@@ -77,4 +77,4 @@ There is little basis here for claiming that employers took evaluation responsib
 
 ---
 
-[Contents](../README.md) · [Methods](../methods.md) · [Next chapter](08-job-search.md)
+[Contents](../summary.md) · [Methods](../methods.md) · [Next chapter](08-job-search.md)
