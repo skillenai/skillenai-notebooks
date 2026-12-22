@@ -1,0 +1,35 @@
+{
+  "title":"Agency and ownership language in software engineer job ads, September–December 2026",
+  "topic":"Software engineering",
+  "start":"2026-09-01",
+  "endExclusive":"2026-12-22",
+  "clock":"Index date (UTC)",
+  "units":"Employer group by title band",
+  "source":"Skillenai job index",
+  "methodology":"The Coordination Tax, Chapter 3",
+  "license":"Free to download and cite. No additional reuse rights granted.",
+  "methods":"Count indexed ads with description text and the phrase software engineer in the title. Exclude titles containing manager, director, intern or internship. Sum both bands before dividing matches by ads for each employer. Each phrase family counts at most once per ad. Anthropic has 29 zero-to-one matches in 160 ads.",
+  "flags":["Includes repeat ads and templates. Dates refer to indexing. The title bands capture explicit words only. Language cannot establish actual decision authority."],
+  "rows":6,
+  "dictionary":{
+    "employer":"Canonical employer grouping. Other employers includes all remaining records.",
+    "title_band":"Titles containing staff, principal or lead versus all remaining eligible titles.",
+    "ads":"Eligible indexed ads.",
+    "zero":"Ads mentioning 0 to 1 or zero to one.",
+    "agency":"Ads mentioning high agency.",
+    "ambiguity":"Ads mentioning navigate ambiguity or navigating ambiguity.",
+    "ownership":"Ads mentioning ownership."
+  },
+  "types":{"employer":"string","title_band":"string","ads":"int","zero":"int","agency":"int","ambiguity":"int","ownership":"int"},
+  "presentation":{
+    "heading":"Language in software engineering job descriptions at Anthropic, OpenAI and other employers",
+    "caption":"Counts by title wording. Match columns overlap.",
+    "columns":[
+      {"field":"employer","title":"Employer","format":"text"},
+      {"field":"title_band","title":"Title band","format":"text"},
+      {"field":"ads","title":"Ads","format":"number"},
+      {"field":"zero","title":"Zero to one","format":"number"},
+      {"field":"agency","title":"High agency","format":"number"}
+    ]
+  }
+}

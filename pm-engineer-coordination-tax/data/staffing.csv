@@ -1,0 +1,15 @@
+company,source,swe,pm,tpm,em,po
+Meta,Combined,1147,51,50,97,
+Meta,Headline,1124,54,50,94,
+Google,Combined,3299,176,200,160,
+Google,Headline,3284,182,195,149,
+Apple,Combined,773,50,40,207,
+Apple,Headline,807,49,46,201,
+Microsoft,Combined,3387,455,213,332,
+Microsoft,Headline,3386,461,199,342,
+JPMorgan Chase,Combined,1207,171,32,35,68
+JPMorgan Chase,Headline,1229,208,32,46,73
+Amazon,Combined,2440,422,219,100,
+Amazon,Headline,2469,423,216,95,
+Mastercard,Combined,205,40,48,,
+Mastercard,Headline,205,47,46,,
