@@ -10,7 +10,9 @@ We retained seven employer identifiers from the initial comparison with at least
 
 We assigned each person once in priority order. Technical program manager, product owner and product manager take precedence over engineering management. We then set aside research engineers and members of technical staff before matching software engineer, software development engineer or SDE. Engineering management includes engineering manager, software development manager and manager followed within 18 characters by engineering. These English patterns miss synonyms and can include compound titles. We suppress counts below ten.
 
-Using only headlines changes Google’s ratio from 18.7 to 18.0 software engineers per product manager, Microsoft’s from 7.4 to 7.3 and JPMorgan Chase’s from 7.1 to 5.9. Both methods draw from the same pool of profiles. Neither gives us complete company headcounts or reporting relationships.
+The staffing chart counts each role separately. For Google, 176 product managers divided by 3,299 engineers and multiplied by 100 gives 5.3 product managers per 100 engineers. Repeating that calculation for 200 technical program managers gives 6.1.
+
+As a check on the title assignments, we also calculated the number of software engineers per product manager. Using only headlines changes Google’s ratio from 18.7 to 18.0 software engineers per product manager, Microsoft’s from 7.4 to 7.3 and JPMorgan Chase’s from 7.1 to 5.9. Both methods draw from the same pool of profiles. Neither gives us complete company headcounts or reporting relationships.
 
 The July analysis used a different provider and different role definitions. Comparing the earlier results with these figures would mix changes in measurement with changes in staffing.
 

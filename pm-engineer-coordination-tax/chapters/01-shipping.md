@@ -1,31 +1,41 @@
-# From code to customers
+# Writing more code and releasing more software
 
-[Boris Cherny estimates](https://borischerny.com/ai/2026/12/21/software-singularity.html) that one product engineer at Anthropic now produces as much as 10 to 100 engineers did a couple of years ago. How could one person get that much work through design, code review, security review and release?
+An engineer changes how a spreadsheet importer reads dates. She saves the new code, adds a warning for ambiguous dates and writes a test to catch mistakes. She records each of those three changes separately in the team’s code history. Each record is called a **commit**.
 
-In his December 21 essay, Cherny describes two changes that helped. His colleagues used Claude to improve the tools they rely on to merge and release code. Every time they removed a source of delay, the next change could move through the system faster. They also gave individuals room to propose experiments and take responsibility for whole products. An engineer who saw a promising idea could start pursuing it.
+Later, the team makes a new version of the software available to customers. That’s a **release**. All three commits went into one release. The customer sees one improvement.
 
-One change reduced the wait **after** the engineer wrote the code. The other reduced the wait **before** the engineer could start.
+That distinction matters when someone says AI has made developers more productive. What did they count?
 
-## How much faster does software reach users?
+## What changed for half a million developers
 
-Cherny’s estimate comes from inside one company. A broader view comes from economists Mert Demirer, Leon Musolff and Liyuan Yang. They linked AI tool use to activity by more than 500,000 GitHub developers. In their [2026 working paper](https://www.nber.org/papers/w35275), they compared developers who adopted coding tools with similar developers to estimate how activity changed after adoption.
+Mert Demirer, Leon Musolff and Liyuan Yang studied more than 500,000 developers who use GitHub to manage their code. They linked developers’ activity on GitHub to their use of AI tools. By comparing people who adopted the tools with similar developers, they estimated how much activity changed as a result.
 
-For autonomous coding agents, the size of the estimated gain depended on the measure.
+Their [2026 working paper](https://www.nber.org/papers/w35275) reports the following estimates for autonomous coding agents, tools that can carry out a programming task on a developer’s behalf.
 
-| What the researchers counted | Estimated cumulative change |
+| What the researchers counted | Estimated cumulative increase |
 | --- | ---: |
-| Commits, each recording a change to the code | +240% |
-| Projects developers worked on | +80% |
-| Software releases | +30% |
+| Commits | 240% |
+| Projects developers worked on | 80% |
+| Releases | 30% |
 
-Imagine a team that used to make 100 commits and publish 10 releases in a quarter. Applying those percentages would give it 340 commits and 13 releases. The example shows why an engineering dashboard can look spectacular while customers notice a more modest change in release frequency.
+To put those percentages in familiar terms, imagine a team that used to make 100 commits and publish 10 releases in a quarter. Applying the study’s estimates would bring it to **340 commits and 13 releases**.
 
-There’s no fixed exchange rate between commits and releases. Developers can split the same work into smaller commits. A team might pack more features into each release. Or a backlog of finished work might be waiting for review. The study’s authors point to human bottlenecks as one explanation. The percentages alone cannot tell us which explanation fits a particular team.
+Why did the number of commits grow so much faster? Perhaps the developers split each task into more commits. Perhaps they put more features into each release. The authors offer another possibility. People still have to review and approve changes, and finished code can pile up while it waits for them.
 
-## First check whether coding got faster
+Counting releases alone can’t distinguish those explanations. It also can’t tell us how long the customer waited for the date fix.
 
-In [a randomized experiment by METR](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf), 16 experienced developers worked on 246 tasks in open-source repositories they knew well. On tasks where they could use early 2025 AI tools, they took 19% longer on average. The result applies to those tools and tasks. It illustrates why assuming a speedup can send a team looking for the wrong problem.
+## What Anthropic changed besides the coding tools
 
-A team investigating its own results needs two clocks. Start one when an engineer begins implementation and stop it when the change is ready for review. Start the other when someone identifies the customer problem and stop it when customers can use the fix.
+[Boris Cherny, the creator of Claude Code](https://borischerny.com/ai/2026/12/21/software-singularity.html), estimates that one product engineer at Anthropic now produces as much as 10 to 100 engineers did a couple of years ago. That’s his assessment of the work his colleagues accomplish. He doesn’t express it in commits or releases, so we can’t use the GitHub study to calculate how far ahead Anthropic is.
 
-If the first clock speeds up and the second barely moves, look at the time on either side of implementation. Who can authorize the work? Who can let it ship?
+His account is useful because he describes specific decisions the company made. Engineers can propose a new product and take responsibility for developing it. That gives them a way to start useful work without waiting for an assignment. When completed changes take too long to reach users, the team examines each step, including security review and release. They use Claude to improve the very tools that move a change into production.
+
+A team that wants to try this approach should first establish where it spends its time.
+
+## How to tell whether the delay is in coding
+
+AI can make the coding itself take longer. In [a randomized experiment by METR](https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf), 16 experienced developers completed 246 tasks in open-source projects they knew well. They took 19% longer on average on tasks where they could use the AI tools available in early 2025. The result is specific to those tools and tasks.
+
+For comparable fixes on your own team, measure how long it takes to write and test the code. Then measure the whole interval from the first customer complaint to the day customers can use the fix.
+
+Suppose coding now takes one day instead of five, but customers still wait three weeks. Where did the other four days go? Start with the first decision in the process. Who can give the engineer permission to begin?

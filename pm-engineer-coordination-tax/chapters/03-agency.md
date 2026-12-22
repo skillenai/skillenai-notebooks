@@ -1,51 +1,45 @@
 # What Anthropic asks of engineers
 
-An engineer can own a service for years without ever deciding what it should do. She might be responsible for keeping it running, fixing bugs and answering the phone at 3 a.m. Another engineer might have to find the first customer for a product that doesn’t exist yet.
+Boris Cherny describes engineers at Anthropic who can propose an idea and build a product around it. We wanted to know whether that expectation shows up when Anthropic recruits engineers.
 
-A job ad could describe either assignment as “ownership.”
+Our first thought was to look for the word “ownership.” It appeared in 20% of Anthropic’s software engineer ads, compared with 40% at OpenAI and 33% at other employers.
 
-We looked for a more specific clue in 54,228 software engineer ads Skillenai indexed worldwide from September 1 through December 21, 2026. How often did employers mention taking something from **zero to one**, the process of turning an idea into a first working product?
+There’s a problem with that word. An engineer who owns a service might be responsible for getting it running again at three in the morning. That tells us very little about whether she can decide what the service should do.
 
-**Anthropic used that language in 18.1% of its ads, nearly 17 times the rate outside the two labs. OpenAI’s rate was 3.9%.**
+## Who asks about building something from scratch?
 
-![Anthropic leads on zero-to-one work and high agency. OpenAI leads on ownership and navigating ambiguity.](../figures/agency.png)
+We looked for a phrase with a narrower meaning. In software development, taking a product from **zero to one** means turning an idea into the first working version. An engineer doing that work may need to find the first users, decide which features to try and abandon ideas that don’t work.
 
-## What the words mean in context
+Skillenai indexed 54,228 job ads with “software engineer” in the title from September 1 through December 21, 2026. We counted descriptions that used “zero to one” or “0 to 1,” including hyphenated versions.
 
-Some Anthropic ads ask candidates about products they’ve built from scratch. Others describe the early stage of the product they would join. Both suggest the employer values experience working out what to build while building it. An engineer can bring that experience to a job and still need permission for every launch.
-
-The phrase “high agency” makes a more direct appeal to people who take initiative. It often appeared in the very same ads. At Anthropic, 14 of the 15 ads mentioning high agency also mentioned zero-to-one work. Six of those 14 shared one job title, Staff Software Engineer in Compute.
-
-| Description language | Anthropic (160) | OpenAI (284) | Other employers (53,784) |
-| --- | ---: | ---: | ---: |
-| Zero to one | 29 (18.1%) | 11 (3.9%) | 578 (1.1%) |
-| High agency | 15 (9.4%) | 3 (1.1%) | 556 (1.0%) |
-| Navigate or navigating ambiguity | 6 (3.8%) | 17 (6.0%) | 658 (1.2%) |
-| Ownership | 32 (20.0%) | 113 (39.8%) | 17,765 (33.0%) |
-
-Each cell shows the number of matching ads and the percentage of that employer group’s ads. An ad can appear in several rows. The last column pools all employers except Anthropic and OpenAI.
-
-OpenAI mentioned navigating ambiguity most often. It also used “ownership” twice as often as Anthropic did. Choosing a single word as a measure of autonomy would let us draw very different conclusions about the same two companies.
-
-## Could repeated ads explain the difference?
-
-We gave each distinct job title one vote per company. If any version of the ad mentioned zero-to-one work, we counted that title once. Anthropic went from 29 matching ads to 15 matching titles out of 83. Its share stayed at 18.1%. OpenAI went from 11 ads to 8 titles out of 149, raising its share to 5.4%.
-
-The difference survived that check. It could still reflect recruiters reusing language across several different titles.
-
-## Could seniority explain it?
-
-Anthropic advertised an unusually senior mix of jobs. The words “staff,” “principal” or “lead” appeared in the titles of 86% of its ads, compared with 23% outside the two labs. We repeated the comparison within each group of titles.
-
-| Titles | Anthropic ads mentioning zero to one | Ads outside both labs mentioning zero to one |
+| Employer | Ads using the phrase | Share of the employer group’s ads |
 | --- | ---: | ---: |
-| Staff, principal or lead | 26 of 137 (19.0%) | 178 of 12,366 (1.4%) |
-| All remaining titles | 3 of 23 (13.0%) | 400 of 41,418 (1.0%) |
+| Anthropic | 29 of 160 | 18.1% |
+| OpenAI | 11 of 284 | 3.9% |
+| All other employers combined | 578 of 53,784 | 1.1% |
 
-The difference remains large among the more senior titles. Only three Anthropic ads account for the result in the second row, so we put less weight on it.
+Some Anthropic ads ask candidates to describe products they’ve built from scratch. Others describe a new product the team is starting. Either way, a candidate reading an Anthropic ad was far more likely to encounter that language.
 
-## What a candidate should ask
+![Anthropic mentioned zero-to-one work and high agency most frequently. OpenAI mentioned ownership and navigating ambiguity most frequently.](../figures/agency.png)
 
-The ads cover all of Anthropic, including teams outside Claude Code. A company launching several products might seek startup experience even if its executives make all the important decisions. That leaves a useful question for an interview.
+The phrase **high agency** refers to a willingness to take initiative. At Anthropic, 14 of the 15 ads that used it also mentioned zero-to-one work. Six of those 14 carried the same title for a staff software engineer working on computing infrastructure. Repeated wording could make a handful of jobs look like a company-wide preference.
 
-*What was the last project an engineer here started without a ticket? Who decided whether it shipped?*
+## What happens if we count each job title once?
+
+Anthropic’s 160 ads had 83 distinct titles. For each title, we checked whether any version of the ad mentioned zero-to-one work. Fifteen did. That’s 18.1% again. At OpenAI, the share rose from 3.9% of ads to 5.4% of distinct titles.
+
+That narrows the difference between the companies slightly. Different jobs can still share a recruiting template, so counting titles can’t eliminate the effect of repeated language.
+
+## Could the difference come from hiring more senior people?
+
+At Anthropic, 86% of the ads included “staff,” “principal” or “lead” in the job title. Outside Anthropic and OpenAI, only 23% did. More experienced engineers might be more likely to have built a product from scratch.
+
+We compared only ads with one of those three words in the title. **Anthropic still mentioned zero-to-one work in 19.0% of those ads** (26 of 137), compared with 1.4% at employers outside the two labs (178 of 12,366). Employers use different titles for similar levels of experience, so this is an approximate comparison.
+
+## What the ads can’t tell a candidate
+
+These ads cover teams across Anthropic, including teams outside Claude Code. A company starting several new products might seek engineers with startup experience even if executives approve every project.
+
+An applicant who wants to know how much freedom the job comes with could ask the hiring manager a more specific question.
+
+*Can you walk me through the last time an engineer here spotted a customer problem and started working on it? Whose permission did they need?*

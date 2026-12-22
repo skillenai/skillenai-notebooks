@@ -1,23 +1,25 @@
-# When the tax reaches 100%
+# Ten improvements built, one approved
 
-A team ships one improvement a week. With AI, its engineer can now build ten in the same time. But the team still makes one product decision at its Friday meeting and authorizes only one improvement for release.
+Suppose a team has a long list of small improvements customers want. Before it adopted AI, its engineer could finish one improvement a week. A manager reviewed it on Friday, approved it and made it available to customers.
 
-Customers get one improvement a week, just as they did before. The team kept its original output and lost **all nine of the extra improvements** it could have delivered. That’s a 100% tax on the gain.
+Now suppose AI lets the engineer finish ten improvements a week. The manager still has time to review only one. Team policy requires approval for each change.
 
-This is a thought experiment. Assume the team has plenty of equally useful work, each change meets the same quality standard and the weekly decision is the only thing holding up delivery.
+**The engineer can build nine more improvements each week. Customers get exactly as many as before.**
 
-## How a team can double output and lose 89% of the gain
+That’s what a 100% coordination tax means in this example. The team still delivers its original one improvement. It loses 100% of the opportunity to deliver nine more. The percentage tells us nothing about how much of the engineer’s day she spends in meetings.
 
-Suppose the Friday meeting now clears two improvements a week. The manager is pleased. Customers get twice as many improvements as before. The engineer is frustrated. She could still deliver eight more if the team could make the decisions.
+## What if the manager approves two changes?
 
-Both are right. They’re comparing different numbers.
+Customers now get two improvements a week instead of one. The team has doubled its output. How much of the opportunity has it used?
 
-| Question | Calculation | Answer |
-| --- | --- | ---: |
-| How many extra improvements could the engineer build? | 10 possible minus 1 before AI | 9 |
-| How many extra improvements reach customers? | 2 shipped minus 1 before AI | 1 |
-| How many of the extra improvements are held up? | 9 possible extras minus 1 delivered | 8 |
-| What share of the potential gain is lost? | 8 divided by 9 | 89% |
+Of the nine additional improvements the engineer could build, just one more reaches customers each week. Eight of the nine remain unused. Eight divided by nine is **89%**.
+
+| Weekly approvals | Improvements customers receive | Extra improvements compared with before AI | Share of the nine extras still out of reach |
+| ---: | ---: | ---: | ---: |
+| 1 | 1 | 0 | 9 of 9 (100%) |
+| 2 | 2 | 1 | 8 of 9 (89%) |
+| 5 | 5 | 4 | 5 of 9 (56%) |
+| 10 | 10 | 9 | 0 of 9 (0%) |
 
 ![Each row starts with one existing improvement and nine possible extras. Clearing one, two, five or ten changes weekly leaves 100%, 89%, 56% or 0% of the extra capacity unused.](../figures/capacity.png)
 
@@ -25,14 +27,14 @@ The first block in every row is the improvement the team could already ship. Onl
 
 ## Where should the team invest next?
 
-Keep approvals at two per week and double build capacity again, from ten to twenty. The team still ships two. Let the team approve a third change instead, and customers receive 50% more improvements.
+Suppose the manager can approve two changes a week. Upgrading the coding tool so the engineer can build twenty instead of ten still leaves customers with two. Giving the engineer authority to release one additional low-risk change each week would bring the total to three.
 
-The principle holds for any step that limits how much work can get through. If a team can approve ten changes but review only two, scheduling more planning meetings won’t help. The next improvement has to come from review.
+That’s the practical reason to identify the step that limits delivery. In this example, a small change to the approval policy would accomplish more than another doubling of coding speed.
 
-## What would justify calling it a coordination tax?
+## When the calculation would be misleading
 
-First establish that the extra capacity could have produced something customers wanted. If there were only two worthwhile changes, the team served all the demand it had. If the engineer used the spare time to prevent an outage, a release count would miss that benefit entirely.
+We invented these numbers to isolate the effect of one approval rule. We assumed that every improvement was equally useful, met the same quality standard and could safely reach customers once approved.
 
-Then test the suspected cause. Let the engineer approve a limited class of changes and see whether useful work reaches customers sooner at the same quality. Only the gain held back by how people organize the work belongs in the coordination tax.
+Real teams have other ways to use the time. An engineer might prevent an outage or make one feature substantially better. A reviewer might catch a mistake that would have damaged customer records. Counting changes would miss those benefits.
 
-That’s why we can calculate a rate for this example but can’t assign one to Anthropic, OpenAI or the developers in the GitHub study. We’d need to see what those same teams could deliver under a different decision process.
+We have no estimate of the coordination tax at any of the companies in this report. To measure it, we’d need to see what the same team could deliver if it changed the rule while maintaining quality. The next chapter describes one way to run that test.

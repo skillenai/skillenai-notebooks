@@ -1,42 +1,40 @@
-# Finding the next bottleneck
+# Which decisions can engineers make for themselves?
 
-Start with the last useful change that took much longer to ship than to build. Ask the engineer to walk you through the wait. At each step, write down who could say yes, what evidence they needed and when they got it.
+The spreadsheet example gives us a specific rule to test. Before an engineer can show a customer a proposed fix, the product manager wants to see a real file that caused the problem. Since customer files contain private information, the engineer must wait for a reviewer to authorize access.
 
-In our spreadsheet example, the team could spend a week trying to get access to customer files. The first question worth asking is whether anyone needs those files to find out if customers understand a date preview.
+Would a made-up spreadsheet work just as well for the first test?
 
-## Trace one change
+## Find out what the team is waiting for
 
-Here’s how the engineer’s week might look under the original approval rule.
+Start by asking the engineer to reconstruct the last time a customer reported that the software had mistaken March 4 for April 3. In our example, the week looks like this.
 
-| When | What happened | What prevented the next step? |
-| --- | --- | --- |
-| Monday morning | The engineer proposes a date preview. | Product wants an example of a failed import. |
-| Monday afternoon | Support locates a customer file. | The file contains private records. |
-| Friday morning | A reviewer authorizes a redacted example. | Product needs to confirm the example shows the problem. |
-| Friday afternoon | The prototype is ready. | The first customer test is next week. |
+| When | What happened |
+| --- | --- |
+| Monday morning | The engineer proposes showing customers the dates in words before they save the file. The product manager asks for an example of the error. |
+| Monday afternoon | Support finds a customer file and requests approval to share it. |
+| Friday morning | A privacy reviewer approves a copy with identifying details removed. The product manager sees the error and agrees to a test. |
+| Friday afternoon | The engineer builds the preview and schedules a customer test for next week. |
 
-Making the prototype twice as fast saves part of Friday afternoon. Agreeing on Monday that an invented spreadsheet is sufficient could save most of the week.
+Writing the code twice as fast would save part of Friday afternoon. Permission to use an invented example on Monday could save most of the week.
 
-Now check whether the same delay recurs. For two weeks, record when each comparable problem first came to the team’s attention, when someone could act on it, when the change was ready and when a customer tried it. Include unfinished work. If two reviews happen at the same time, count the overlapping wait once.
+One slow request might be unusual. For the next few weeks, record when each similar request arrived, who needed to make a decision, how long that decision took and when a customer first tried the proposed change. Include requests still waiting for a decision.
 
-## Try changing one rule
+## Give the engineer one specific permission
 
-For the next set of low-risk interface changes, let an engineer test a prototype with volunteers using invented data without waiting for the planning meeting. Keep the existing requirements for access to customer records and changes to stored data.
+For low-risk changes to the import screen, let engineers show volunteers a working example using invented data without first getting the product manager’s approval. Leave the rules for accessing real customer files and releasing software unchanged.
 
-Where there are enough comparable requests, randomly assign half to the new rule and keep the usual process for the rest. Give both groups the same follow-up period. Decide in advance what would persuade the team to keep the change.
+If the team has enough comparable requests, randomly assign half to the new process. Handle the rest as usual. Track each request for the same amount of time.
 
-- **Speed.** What share of requests reached a customer test within seven days? Keep requests still waiting in the denominator.
-- **Customer benefit.** Once a fix ships, what share of imports succeed without a date correction or a support request?
-- **Safety.** How many dates does the system misinterpret per thousand imports? Check the support team’s workload too. The engineer may have saved time by moving work onto someone else.
+## Check two results separately
 
-A handful of requests can expose a frustrating delay. It takes more observations to tell whether the new rule reliably improves outcomes. A shared review queue can also shorten for both groups, making the difference harder to see.
+**Did customers get to try an idea sooner?** For each group, count how many requests led to a customer test within seven days. Divide by all requests in that group, including those still waiting. If the new group reaches customers sooner, the team has found a way to speed up testing.
 
-## Follow the delay when it moves
+**Did the software get better?** Keep following each request. Record whether the team released a fix, changed the design or dropped the idea after the test. For the date preview, check whether customers who use it import dates correctly more often. Compare similar imports with and without the preview. Count errors discovered later, even when the customer never contacted support.
 
-If customer tests happen sooner but imports still fail, the team has learned something about the proposed fix. If errors rise, restore the safeguard and redesign the test. If customers benefit and quality holds, repeat the exercise at the next place work piles up.
+A faster test might reveal that customers routinely click through the preview without reading it. In that case, the team has learned to try another design. It still owes customers a fix.
 
-[Boris Cherny describes doing this after a bug made Claude forgetful for two weeks](https://borischerny.com/ai/2026/12/21/software-singularity.html). His team replayed the review with the full code available. One model missed the defect again. A newer model caught it. They now had a concrete failure they could use to evaluate future reviews.
+## Decide what to keep
 
-A manager can apply the same discipline to a decision that cost the team a week. Write down what the reviewer needed to know, who could safely make the call and what should happen the next time.
+If the new rule gets useful feedback sooner, check that it hasn’t shifted a week of work onto support staff or exposed customer data. If those checks hold, keep the rule for this kind of test. Then look at where the next delay occurs. Perhaps customers can now try the preview on Tuesday, but a finished fix still waits a month for release.
 
-**When an engineer finishes a week’s work before lunch on Monday, what do you trust her to do after lunch?**
+The engineer who finished early on Monday can now answer a question the team used to debate on Friday. **When customers see “April 3” spelled out, do they catch the mistake?**

@@ -36,7 +36,7 @@ for source in ("Combined", "Headline"):
     for r in sample:
         se, pm, tpm = (int(r[k]) for k in ["swe", "pm", "tpm"])
         assert min(se, pm, tpm) >= 10
-        print(source, r["company"], round(se/pm,1), round(se/(pm+tpm),1))
+        print(source, r["company"], round(se/pm,1), round(100*pm/se,1), round(100*tpm/se,1))
 assert subprocess.check_output([sys.executable, root/"analysis/model.py"]) == (root/"data/capacity.csv").read_bytes()
 for page in root.rglob("*.md"):
     for link in re.findall(r"\]\(([^)]+)\)", page.read_text()):

@@ -1,28 +1,32 @@
 # The Coordination Tax
 
+It’s noon on Monday. Imagine you’re an engineer who just finished a 40-hour assignment in four hours with the help of AI.
+
+You already know what you’d like to fix next. Customers keep uploading spreadsheets with dates like 03/04/2026. They mean March 4. Your software reads April 3.
+
+What if the software spelled out “April 3” and asked customers to confirm before saving the dates? You could build a working example this afternoon and try it with a customer tomorrow.
+
+There’s one catch. You need the product manager’s approval to start. She reviews new requests on Fridays.
+
 **An engineer who can build ten times faster with AI but has no authority to decide what to build next can deliver exactly zero additional value.**
 
-It’s Monday morning. An engineer has finished the work her team expected to take all week. She knows what she’d like to fix next. Customers keep importing spreadsheets with the month and day reversed. Can she call a customer, try a solution and see whether it works? Or does she need to wait for Friday’s planning meeting?
+By Tuesday, you could have learned whether a customer would catch the mistake. Instead, you’re waiting for permission to run the test. We call the cost of that wait the **coordination tax**.
 
-Her company paid for a coding agent. What it gets for those four days depends on who can decide how to use them.
+## What happens when engineers finish early?
 
-[Boris Cherny](chapters/01-shipping.md) describes engineers at Anthropic who can propose a product and take responsibility for getting it into customers’ hands. [Santiago Valdarrama](chapters/04-incentives.md) describes developers who depend on someone else to assign every task. Finish early in the second company and you may have a good reason to keep quiet about it.
+Boris Cherny, who created Claude Code at Anthropic, [describes engineers at his company](chapters/01-shipping.md) who can propose new products and take responsibility for building them. [Santiago Valdarrama writes about conversations with developers](chapters/04-incentives.md) who have to wait for someone else to assign more work. He says some hide how quickly they finish because they fear their employer will decide it needs fewer people.
 
-We call the share of AI’s potential productivity gain that a team loses while deciding, coordinating and approving work the **coordination tax**. If the team can still authorize only one change a week, it can [lose the entire gain](chapters/05-capacity.md). That’s a possible outcome, and a testable one.
+Those accounts raise a question for any company buying AI coding tools. **When writing the code takes less time, what determines whether customers get a useful improvement sooner?**
 
-## What the evidence shows
+We looked at what developers release, who helps them get the work done and what employers expect engineers to decide for themselves.
 
-- **Writing code and releasing software speed up by different amounts.** A [study of more than 500,000 developers](chapters/01-shipping.md) estimated a 240% increase in commits with autonomous coding agents and a 30% increase in releases. The study leaves open how much of that gap comes from coordination.
-- **Counting product managers misses much of the work.** In our [US profile sample](chapters/02-staffing.md), Google had more technical program managers than product managers. Counting both cut the apparent number of engineers per coordinating role by more than half.
-- **Anthropic stands out for how often it mentions building a product from scratch.** Among [54,228 software engineer ads](chapters/03-agency.md) Skillenai indexed from September 1 through December 21, 2026, 18.1% of Anthropic’s ads mentioned “zero to one,” compared with 3.9% at OpenAI and 1.1% elsewhere. Ads show what employers ask for. To learn who actually gets to decide, [follow a change from the first customer complaint to the release](chapters/06-bottlenecks.md).
+One clue came from 54,228 software engineer job ads that Skillenai indexed from September 1 through December 21, 2026. The phrase “zero to one,” shorthand for building something from scratch, appeared in 18% of Anthropic’s ads, 4% of OpenAI’s and 1% of the remaining ads. Building a product from scratch often involves deciding what to try first. How much of that decision belongs to the engineer? That’s the question to ask about the next Monday afternoon at your own company.
 
 ## Read the report
 
-| Chapter | Question |
-| --- | --- |
-| [1 · From code to customers](chapters/01-shipping.md) | Where does the speedup shrink? |
-| [2 · Who coordinates the work?](chapters/02-staffing.md) | Can staffing ratios tell us who makes decisions? |
-| [3 · What Anthropic asks of engineers](chapters/03-agency.md) | How often do employers ask engineers to start something new? |
-| [4 · The economics of sandbagging](chapters/04-incentives.md) | Why might a developer hide the time AI saves? |
-| [5 · When the tax reaches 100%](chapters/05-capacity.md) | How can a team lose all the gain and still ship every week? |
-| [6 · Finding the next bottleneck](chapters/06-bottlenecks.md) | Which decision should the team try delegating first? |
+1. [When AI helps developers write more code, do they release software more often?](chapters/01-shipping.md)
+2. [Does having fewer product managers give engineers more say over what they build?](chapters/02-staffing.md)
+3. [What does Anthropic ask engineers to do in its job ads?](chapters/03-agency.md)
+4. [Why would an engineer hide the time AI saves?](chapters/04-incentives.md)
+5. [If an engineer can build ten improvements a week, why might customers still get only one?](chapters/05-capacity.md)
+6. [How can a team test whether giving engineers more authority helps customers?](chapters/06-bottlenecks.md)

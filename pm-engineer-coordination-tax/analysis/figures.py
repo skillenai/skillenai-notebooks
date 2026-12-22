@@ -85,24 +85,22 @@ def save(fig, name, note):
 
 def staffing():
     rows = [r for r in read("staffing.csv") if r["source"] == "Combined"]
-    fig = chart("The PM ratio depends on who counts", "Software engineers per product manager, then per product or technical program manager", 6.4)
-    ax = panel(fig, [.22,.17,.69,.56], "x")
-    ax.set_xlim(0,24)
-    ax.set_ylim(-.65,6.65)
+    fig = chart("Who helps engineers plan and deliver software?", "Number of people in each role per 100 software engineers in the US profile sample", 7)
+    ax = panel(fig, [.22,.16,.69,.59], "x")
+    ax.set_xlim(0,27)
+    ax.set_ylim(-.55,6.55)
     for i, r in enumerate(rows[::-1]):
-        a = int(r["swe"])/int(r["pm"])
-        b = int(r["swe"])/(int(r["pm"])+int(r["tpm"]))
-        ax.plot([b,a],[i,i],color=GRID,lw=4)
-        for x,side,color in [(b,-1,BLUE),(a,1,VIOLET)]:
-            ax.scatter(x,i,s=105,color=color,zorder=3)
-            ax.text(x+side*.56,i,f"{x:.1f}",ha="left" if side>0 else "right",va="center",weight="bold")
+        for key,offset,color in [("pm",.19,VIOLET),("tpm",-.19,BLUE)]:
+            value = 100 * int(r[key]) / int(r["swe"])
+            ax.barh(i+offset,value,height=.31,color=color)
+            ax.text(value+.28,i+offset,f"{value:.1f}",va="center",weight="bold",size=10)
     ax.set_yticks(range(7),[r["company"] for r in rows[::-1]])
-    fig.text(.22,.78,"With technical program managers",color=BLUE,weight="bold")
-    fig.text(.62,.78,"Product managers alone",color=VIOLET,weight="bold")
+    fig.text(.22,.79,"Product managers",color=VIOLET,weight="bold")
+    fig.text(.50,.79,"Technical program managers",color=BLUE,weight="bold")
     save(fig,"staffing","Source: Skillenai analysis of US tech profiles, July–September 2026 snapshots.\nCounts reflect selected titles in the sample. Reporting lines are unknown.")
 
 def agency():
-    fig = chart("What employers ask engineers to bring", "Share of software engineer ads mentioning each phrase, September 1 to December 21, 2026", 6.6)
+    fig = chart("Which phrases appear in software engineering ads?", "Share of software engineer ads mentioning each phrase, September 1 to December 21, 2026", 6.6)
     rows = read("postings.csv")
     for j, (name,n) in enumerate([("Anthropic",160),("OpenAI",284),("Other employers",53784)]):
         x=.27+j*.23
@@ -122,7 +120,7 @@ def agency():
     save(fig,"agency","Source: Skillenai job index. All bars run from 0% to 40%. Phrases can overlap.\nNavigate ambiguity includes navigating ambiguity. Repeated ads count.")
 
 def capacity():
-    fig=chart("Where do the nine extra changes go?", "Weekly capacity after a tenfold coding speedup, starting from one change per week")
+    fig=chart("How many improvements reach customers?", "The engineer can build ten improvements a week with AI, up from one. Each needs approval.")
     ax=panel(fig,[.29,.21,.62,.50],None)
     rows=[r for r in read("capacity.csv") if int(r["build_capacity"])==10]
     for i,r in enumerate(rows):
@@ -130,13 +128,13 @@ def capacity():
         for k in range(10):
             ax.barh(i,.93,left=k,height=.56,color=DEEP if k==0 else CYAN if k<n else GRID)
         ax.text(10.2,i,f"{float(r['unused_gain_pct']):.0f}%",va="center",weight="bold")
-    ax.set_yticks(range(4),[f"Can clear {r['downstream_capacity']} per week" for r in rows])
+    ax.set_yticks(range(4),[f"Approves {r['downstream_capacity']} per week" for r in rows])
     ax.set_xticks([])
-    fig.text(.29,.756,"Original",color=DEEP,weight="bold")
-    fig.text(.43,.756,"Extra shipped",color="#00788A",weight="bold")
+    fig.text(.29,.756,"Before AI",color=DEEP,weight="bold")
+    fig.text(.43,.756,"Extra delivered",color="#00788A",weight="bold")
     fig.text(.63,.756,"Unused",color=MUTED,weight="bold")
-    fig.text(.86,.756,"Gain lost",weight="bold")
-    save(fig,"capacity","Illustrative model. Each block is one change. The percentage uses the nine extra\nchanges as its denominator. All changes have equal value and pass quality checks.")
+    fig.text(.86,.756,"Lost share",weight="bold")
+    save(fig,"capacity","Illustrative model. Each block represents one possible improvement per week.\nThe percentage shows how many of the nine extra improvements go unused.")
 
 if __name__ == "__main__":
     with TemporaryDirectory() as tmp:
