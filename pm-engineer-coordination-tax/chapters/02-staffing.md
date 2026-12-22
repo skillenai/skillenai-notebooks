@@ -1,16 +1,24 @@
 # Who coordinates the work?
 
-Suppose you hear that a company has one product manager for every 20 software engineers. Is each engineer free to decide what to build? Or do 20 people queue behind one person for an answer?
+Imagine two companies with one product manager for every 20 software engineers. In the first, the product manager sets a goal and the engineers decide how to reach it. In the second, all 20 engineers need the product manager’s approval before starting a task. The companies would look identical in a staffing survey. An engineer who finishes early would know the difference immediately.
 
-We started this research in July with a comparison of engineers per product manager. For this edition we rebuilt the comparison using US tech profiles from three snapshots, covering 808,001 distinct profiles before company and title filters. We chose seven employers from the original comparison with enough observations to examine several titles. The counts describe people in that sample. They cannot establish December payrolls.
+Even that simple ratio turns out to depend on which titles you count.
 
-## Change one title and the picture changes
+## Google has two answers
 
-At Google we counted 3,299 software engineers and 176 product managers. That makes 18.7 engineers per PM. We also counted 200 technical program managers. Include them in the denominator and the ratio drops to 8.8. Nothing changed about the company during that calculation.
+In our US profile sample, 3,299 people at Google had software engineering titles and 176 had product manager titles. That works out to **18.7 engineers per product manager**.
+
+We also found 200 technical program managers. A product manager might decide that customers need a more reliable spreadsheet importer. A technical program manager might arrange for the teams that handle file uploads, data storage and billing to make compatible changes in time for launch.
+
+Both roles can help engineers get a product out the door. Count all 376 people in those two roles and the same 3,299 engineers now work out to **8.8 engineers per person in either role**.
 
 ![At Google the ratio falls from 18.7 to 8.8 when technical program managers are included. At Microsoft it falls from 7.4 to 5.1.](../figures/staffing.png)
 
-Product managers often decide which customer problems deserve attention. Technical program managers may spend their time getting several teams to deliver a change together. Counting both answers a different question. It illustrates how much of the apparent staffing difference depends on which kind of coordination the observer recognizes.
+The effect varies by employer. At Microsoft, including technical program managers takes the ratio from 7.4 to 5.1. At JPMorgan Chase, a third title matters. We found 68 product owners alongside 171 product managers. Counting those two titles together takes the ratio from 7.1 to 5.1 even before including technical program managers.
+
+## Who appears in the sample?
+
+We combined three US tech profile samples collected between July and September 2026. After removing duplicates, we had 808,001 profiles to search. The table shows how many people we found in each role at seven employers. The employment histories lag the collection dates, so these counts cannot tell us how many people worked at each company in December.
 
 | Employer | Software engineers | Product managers | Technical program managers | Engineering managers |
 | --- | ---: | ---: | ---: | ---: |
@@ -22,12 +30,12 @@ Product managers often decide which customer problems deserve attention. Technic
 | Amazon | 2,440 | 422 | 219 | 100 |
 | Mastercard | 205 | 40 | 48 | — |
 
-The dash suppresses a count below ten. Employer identifiers are separate, so Amazon excludes the distinct AWS entry and Meta excludes the Facebook entry. At JPMorgan Chase we also found 68 product owners. Adding them to the 171 PMs changes the software engineer ratio from 7.1 to 5.1 before counting a single program manager.
+A dash means fewer than ten observations. Amazon and AWS have separate records, as do Meta and Facebook. We use only the employer named in each row. The [methods](../methods.md) show how the ratios change when we rely on profile headlines alone.
 
-## The limit of an org chart
+## Why the last column can’t tell us team size
 
-Even the numerator is negotiable. An engineering manager at Apple might lead a hardware team. A software developer at another employer might use a title like Member of Technical Staff. Dividing the columns would put people who have never worked together into an imaginary reporting relationship. We withdrew the July draft’s claim of a universal span of control for precisely this reason.
+The 207 engineering managers in the Apple sample may manage hardware engineers, software engineers, other managers or a mix of all three. We can’t tell which of the 773 software engineers report to them. Dividing those two counts would give a precise answer to the wrong question.
 
-As a check, we classified the same profiles using headline text alone. Google moves from 18.7 to 18.0 engineers per PM and Microsoft from 7.4 to 7.3. JPMorgan Chase moves from 7.1 to 5.9. Broad differences survive, but exact rankings deserve caution. Both readings share the same title-based selection into the sample.
+The same problem applies to decision-making. A product manager who settles a dispute among three teams can save everyone a week. Requiring that same person to approve every change to a button label can cost a week. The staffing ratio stays exactly the same.
 
-A PM who secures a decision from three business units can save a week. A PM who must sign off on every wording change can cost one. To learn which decisions employers expect engineers to make, we turned to the jobs they advertise.
+To get closer to the question of what engineers themselves are expected to do, we looked at how employers describe the job.

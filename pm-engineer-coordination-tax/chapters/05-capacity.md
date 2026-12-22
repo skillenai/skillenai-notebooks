@@ -1,25 +1,38 @@
 # When the tax reaches 100%
 
-Start with an engineer who can build one useful change each week. The team can decide on one change, review one and get one into customers’ hands. Now let AI raise the engineer’s capacity to ten while every other limit stays fixed.
+A team ships one improvement a week. With AI, its engineer can now build ten in the same time. But the team still makes one product decision at its Friday meeting and authorizes only one improvement for release.
 
-The team still ships one. **All nine additional changes per week are potential output the team cannot use.** The engineer may spend the time waiting, stockpile unfinished work or wisely avoid starting it. The customer sees the same release rate in each case.
+Customers get one improvement a week, just as they did before. The team kept its original output and lost **all nine of the extra improvements** it could have delivered. That’s a 100% tax on the gain.
 
-![At a build capacity of ten, clearing one, two, five or ten changes a week leaves 100%, 89%, 56% or 0% of the potential gain unused.](../figures/capacity.png)
+This is a thought experiment. Assume the team has plenty of equally useful work, each change meets the same quality standard and the weekly decision is the only thing holding up delivery.
 
-## What the percentage means
+## How a team can double output and lose 89% of the gain
 
-Let **B** be weekly build capacity after AI and **C** the maximum number of changes the rest of the organization can select, review and release in a week. Both start at one. Assume B is greater than one and C stays at least one. The sustainable rate is the smaller of B and C.
+Suppose the Friday meeting now clears two improvements a week. The manager is pleased. Customers get twice as many improvements as before. The engineer is frustrated. She could still deliver eight more if the team could make the decisions.
 
-**Share of the gain lost = (B − min(B, C)) / (B − 1)**
+Both are right. They’re comparing different numbers.
 
-If build capacity rises to ten and the rest of the team doubles capacity to two, output doubles. That is a real improvement. It still leaves eight of nine additional changes unrealized, or 89% of the possible gain. At a fixed capacity of two, speeding up coding again to 20 increases the lost fraction to 18 of 19, or 95%.
+| Question | Calculation | Answer |
+| --- | --- | ---: |
+| How many extra improvements could the engineer build? | 10 possible minus 1 before AI | 9 |
+| How many extra improvements reach customers? | 2 shipped minus 1 before AI | 1 |
+| How many of the extra improvements are held up? | 9 possible extras minus 1 delivered | 8 |
+| What share of the potential gain is lost? | 8 divided by 9 | 89% |
 
-That is how the coordination tax can approach 100% even at a company reporting productivity gains. The denominator is the **extra capacity AI made possible**. A 100% tax on that gain says nothing about the fraction of the workday spent in meetings.
+![Each row starts with one existing improvement and nine possible extras. Clearing one, two, five or ten changes weekly leaves 100%, 89%, 56% or 0% of the extra capacity unused.](../figures/capacity.png)
 
-## When the label is justified
+The first block in every row is the improvement the team could already ship. Only the other nine blocks count toward the potential gain. The gray blocks show how much of that gain goes unused.
 
-The model assumes enough valuable work, comparable changes, stable quality and a sustained bottleneck. It counts only changes reaching users. If a team uses the extra time to prevent outages, lower costs or make one release far more valuable, the count misses real gains. If there are only two useful changes to make, the constraint is demand.
+## Where should the team invest next?
 
-We would attribute an observed shortfall to coordination only after showing that changing who decides, or how reviews happen, unlocks useful output at comparable quality. The chart assumes that condition by construction. Applying it to the GitHub estimates in Chapter 1 or the job descriptions in Chapter 3 would turn different units into a fictitious measurement.
+Keep approvals at two per week and double build capacity again, from ten to twenty. The team still ships two. Let the team approve a third change instead, and customers receive 50% more improvements.
 
-The model has a practical implication. If the team can already build ten and clear two, another doubling of coding speed buys no additional releases. Finding a way to clear a third useful change buys a 50% increase.
+The principle holds for any step that limits how much work can get through. If a team can approve ten changes but review only two, scheduling more planning meetings won’t help. The next improvement has to come from review.
+
+## What would justify calling it a coordination tax?
+
+First establish that the extra capacity could have produced something customers wanted. If there were only two worthwhile changes, the team served all the demand it had. If the engineer used the spare time to prevent an outage, a release count would miss that benefit entirely.
+
+Then test the suspected cause. Let the engineer approve a limited class of changes and see whether useful work reaches customers sooner at the same quality. Only the gain held back by how people organize the work belongs in the coordination tax.
+
+That’s why we can calculate a rate for this example but can’t assign one to Anthropic, OpenAI or the developers in the GitHub study. We’d need to see what those same teams could deliver under a different decision process.

@@ -1,21 +1,31 @@
 # The economics of sandbagging
 
-[Santiago Valdarrama describes a conversation](https://www.linkedin.com/posts/svpino_a-ton-of-developers-are-sandbagging-and-lying-share-7541143007396405248-FvwO/) that should worry anyone running a software team. A developer can empty the backlog in days. The manager controls which work enters it. What does the developer stand to gain by demonstrating just how little work is left?
+An engineer who finishes a week’s work on Monday has a choice. Tell the manager now, or wait until Friday. What happens the next time she finishes early depends on how the manager responds the first time.
 
-If finishing early earns access to the next interesting problem, speed has a payoff. If the most likely reward is a smaller team and a higher quota, hiding capacity can look like the safer bet. Valdarrama calls that sandbagging. His account describes an incentive and reports conversations. It gives us no reliable estimate of how many developers act on it.
+[Santiago Valdarrama describes developers](https://www.linkedin.com/posts/svpino_a-ton-of-developers-are-sandbagging-and-lying-share-7541143007396405248-FvwO/) who say they can finish their assigned work in a fraction of the time they report. They depend on other people to decide what goes into the backlog. Once it’s empty, they worry that management will conclude the team needs fewer people.
 
-## The same delay with everyone working hard
+Valdarrama calls deliberately hiding that spare capacity **sandbagging**. His conversations offer a reason someone might do it. They don’t establish how common it is.
 
-Take a hypothetical engineer who notices that customers keep uploading dates in the wrong format. The fix takes an hour with an agent. Before deploying it, the engineer needs to decide how the importer should handle 03/04/2026.
+A company can also produce the same delay when every person reports their time honestly.
 
-One developer deliberately stretches the estimate to Friday. Another raises the ambiguity immediately. Product requests a design review. Design asks support for examples. Support needs approval to share customer files. Everyone on the second team is busy. Both fixes are still waiting on Friday.
+## Three ways to spend Monday afternoon
 
-There is a real danger here. Silently converting March 4 into April 3 can corrupt a customer’s records. Someone should object. The question is what the objection allows the engineer to do next.
+Consider the spreadsheet problem from the introduction. A customer uploads a file containing the date **03/04/2026**. The customer means March 4. The software records April 3. The engineer has an idea for a fix. Show a preview and ask the customer to confirm the date format before saving anything.
 
-A team could give the engineer permission to prototype an explicit date selector with synthetic files, test it with willing customers and release it behind a flag. It could reserve changes to existing stored dates for a separate review. An objection that identifies a risk and a safe next step has just saved time. A general rule that all importer work must wait for the monthly committee has consumed it.
+Imagine three versions of the same week.
 
-## Look at who can say yes
+**The engineer hides the time she saved.** The last time she finished early, her manager asked whether the team still needed two engineers. This time she keeps the original Friday deadline. Nobody hears about the date problem.
 
-We would distinguish deliberate withholding from an organization that unintentionally produces the same delay. The distinction changes the remedy. Promising more interesting work to a fast engineer does little if that person still has to wait a month for permission. Delegating more authority does little if revealing a spare day threatens someone’s job.
+**The engineer speaks up and gets stuck.** Her manager agrees the idea is worth testing. Product asks for examples before approving a change. Support needs permission to share customer files. The privacy reviewer meets on Friday. By the end of the week, four people have worked on the request and no customer has seen a preview.
 
-The time between a commit and a release cannot tell an observer which motive was present. A manager who starts tracking keyboard activity may simply make the performance of busyness more valuable. A better first move is to ask the team to identify one useful thing it finished early, what happened next and who could have changed the answer.
+**The engineer can run a limited test.** The team has already agreed that engineers can test interface ideas with volunteers using invented data. She builds a preview on Monday and asks a customer to try it on Tuesday. A separate review is still required before the software can change any stored dates.
+
+The second team had a sound reason to protect customer files. It lost time because the process for accessing those files also blocked a test that could use invented data.
+
+## Why the distinction matters
+
+By Friday, both teams have finished the week’s assigned work. Neither has tested the preview. The remedies differ.
+
+In the first case, the manager needs to make early completion worth reporting. One way is to give the engineer time to pursue a customer problem she has identified and recognize her for the result. In the second case, the manager needs to spell out which decisions the engineer can make herself and which risks require review.
+
+Before inferring intent from a slow week, ask two questions. **What happened the last time someone reported finishing early? What could that person start without asking permission?**

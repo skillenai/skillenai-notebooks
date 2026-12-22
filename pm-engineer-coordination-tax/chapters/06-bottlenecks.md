@@ -1,28 +1,42 @@
 # Finding the next bottleneck
 
-In Cherny’s account, a bug he shipped made Claude forgetful for two weeks. When the team replayed the review with the full code available, one model still missed it. A later model caught it. The useful management detail is that the failure became a case the team could run again. [Cherny describes the process here](https://borischerny.com/ai/2026/12/21/software-singularity.html).
+Start with the last useful change that took much longer to ship than to build. Ask the engineer to walk you through the wait. At each step, write down who could say yes, what evidence they needed and when they got it.
 
-That example suggests a discipline for any team adopting AI. Keep the protection a review is supposed to provide. Find out how often people are paying to rediscover the same answer.
+In our spreadsheet example, the team could spend a week trying to get access to customer files. The first question worth asking is whether anyone needs those files to find out if customers understand a date preview.
 
-## Follow a change all the way through
+## Trace one change
 
-Pick one recurring customer problem. For the date importer, the outcome might be the share of customers who complete an import without correcting a date or contacting support. Set a safety measure alongside it, such as confirmed misinterpretations per thousand imports.
+Here’s how the engineer’s week might look under the original approval rule.
 
-For two weeks, follow every comparable request from the first report through release and customer verification. Keep unfinished requests in view. Record when each decision was requested, who could make it and when work could proceed. Separate active work from waiting. If two approvals run in parallel, only the slower one delays the next step.
-
-| What you observe | What to try | What would count as progress |
+| When | What happened | What prevented the next step? |
 | --- | --- | --- |
-| Work stops until planning day | Give one engineer a customer outcome and a menu of reversible experiments | Less time to the first customer test |
-| Reviewers keep asking for the same evidence | Generate that evidence with each change and retain escalation for exceptions | Shorter review queues without more regressions |
-| Approved changes sit in a release queue | Trial smaller flagged releases with rollback and monitoring | Earlier customer benefit at comparable failure rates |
-| Releases accelerate but the problem persists | Give the owner access to support cases and permission to stop an unsuccessful experiment | More successful imports and less rework |
+| Monday morning | The engineer proposes a date preview. | Product wants an example of a failed import. |
+| Monday afternoon | Support locates a customer file. | The file contains private records. |
+| Friday morning | A reviewer authorizes a redacted example. | Product needs to confirm the example shows the problem. |
+| Friday afternoon | The prototype is ready. | The first customer test is next week. |
 
-## Run a comparison that can disappoint you
+Making the prototype twice as fast saves part of Friday afternoon. Agreeing on Monday that an invented spreadsheet is sufficient could save most of the week.
 
-For the next two weeks, change one rule for a randomly selected subset of eligible, low-risk requests. Keep the old process for the rest. For example, let the assigned engineer test a reversible interface change without a planning meeting. Leave changes to stored data under the existing review. Record any exceptions and any waits shifted onto reviewers or support staff.
+Now check whether the same delay recurs. For two weeks, record when each comparable problem first came to the team’s attention, when someone could act on it, when the change was ready and when a customer tried it. Include unfinished work. If two reviews happen at the same time, count the overlapping wait once.
 
-Compare the median and the slowest tenth of elapsed times, the share still waiting at a common follow-up date, and customer outcomes. Allow equal follow-up for both groups. Small teams may need several cycles. A shared reviewer can also speed up for everyone when their queue shrinks, making the comparison conservative.
+## Try changing one rule
 
-If the queue shrinks and customers see no improvement, investigate problem selection. If errors rise, restore the protection and redesign the experiment. If both speed and quality improve, look again for the step that now takes longest.
+For the next set of low-risk interface changes, let an engineer test a prototype with volunteers using invented data without waiting for the planning meeting. Keep the existing requirements for access to customer records and changes to stored data.
 
-The most revealing question to ask on Monday morning may be the simplest. **When an engineer finishes a week’s work before lunch, what are they trusted to do after lunch?**
+Where there are enough comparable requests, randomly assign half to the new rule and keep the usual process for the rest. Give both groups the same follow-up period. Decide in advance what would persuade the team to keep the change.
+
+- **Speed.** What share of requests reached a customer test within seven days? Keep requests still waiting in the denominator.
+- **Customer benefit.** Once a fix ships, what share of imports succeed without a date correction or a support request?
+- **Safety.** How many dates does the system misinterpret per thousand imports? Check the support team’s workload too. The engineer may have saved time by moving work onto someone else.
+
+A handful of requests can expose a frustrating delay. It takes more observations to tell whether the new rule reliably improves outcomes. A shared review queue can also shorten for both groups, making the difference harder to see.
+
+## Follow the delay when it moves
+
+If customer tests happen sooner but imports still fail, the team has learned something about the proposed fix. If errors rise, restore the safeguard and redesign the test. If customers benefit and quality holds, repeat the exercise at the next place work piles up.
+
+[Boris Cherny describes doing this after a bug made Claude forgetful for two weeks](https://borischerny.com/ai/2026/12/21/software-singularity.html). His team replayed the review with the full code available. One model missed the defect again. A newer model caught it. They now had a concrete failure they could use to evaluate future reviews.
+
+A manager can apply the same discipline to a decision that cost the team a week. Write down what the reviewer needed to know, who could safely make the call and what should happen the next time.
+
+**When an engineer finishes a week’s work before lunch on Monday, what do you trust her to do after lunch?**

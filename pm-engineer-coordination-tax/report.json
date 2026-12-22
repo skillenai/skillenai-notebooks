@@ -3,7 +3,7 @@
   "title": "The Coordination Tax",
   "subtitle": "Why some engineers use AI to ship whole products while others wait for the next ticket",
   "edition": "December 2026",
-  "revision": "2026-12-v1",
+  "revision": "2026-12-v2",
   "region": "Global postings and US profiles",
   "chapters": [
     {"slug":"01-shipping","name":"From code to customers"},
