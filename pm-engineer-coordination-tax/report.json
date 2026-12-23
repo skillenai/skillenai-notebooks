@@ -1,17 +1,17 @@
 {
   "slug": "pm-engineer-coordination-tax",
   "title": "The Coordination Tax",
-  "subtitle": "Why faster coding doesn’t always get software to customers sooner",
+  "subtitle": "Why AI makes some engineers more productive while others wait for the next ticket",
   "edition": "December 2026",
-  "revision": "2026-12-v3",
+  "revision": "2026-12-v4",
   "region": "Global postings and US profiles",
   "chapters": [
-    {"slug":"01-shipping","name":"Writing more code and releasing more software"},
-    {"slug":"02-staffing","name":"Who decides what engineers build?"},
-    {"slug":"03-agency","name":"What Anthropic asks of engineers"},
+    {"slug":"01-shipping","name":"The software singularity is unevenly distributed"},
+    {"slug":"02-staffing","name":"Who decides what gets built?"},
+    {"slug":"03-agency","name":"What Anthropic hires engineers to do"},
     {"slug":"04-incentives","name":"The economics of sandbagging"},
-    {"slug":"05-capacity","name":"Ten improvements built, one approved"},
-    {"slug":"06-bottlenecks","name":"Which decisions can engineers make for themselves?"}
+    {"slug":"05-capacity","name":"The coordination tax approaches 100%"},
+    {"slug":"06-bottlenecks","name":"Managing for the next bottleneck"}
   ],
   "sources": {
     "staffing.png":{"Title counts":"staffing.csv"},

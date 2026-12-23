@@ -1,32 +1,51 @@
 # The Coordination Tax
 
-It’s noon on Monday. Imagine you’re an engineer who just finished a 40-hour assignment in four hours with the help of AI.
+## The story I’d tell
 
-You already know what you’d like to fix next. Customers keep uploading spreadsheets with dates like 03/04/2026. They mean March 4. Your software reads April 3.
+[Boris Cherny](https://borischerny.com/ai/2026/12/21/software-singularity.html) describes a product engineer at Anthropic producing what previously required 10–100 engineers. Crucially, he attributes much of that acceleration to two things working together.
 
-What if the software spelled out “April 3” and asked customers to confirm before saving the dates? You could build a working example this afternoon and try it with a customer tomorrow.
+- Systematically identifying and eliminating bottlenecks throughout the software development lifecycle.
+- Giving individuals the authority to experiment, make decisions and own substantial areas of the business.
 
-There’s one catch. You need the product manager’s approval to start. She reviews new requests on Fridays.
+[Santiago Valdarrama](https://www.linkedin.com/posts/svpino_a-ton-of-developers-are-sandbagging-and-lying-share-7541143007396405248-FvwO/) describes the opposite organizational environment. Engineers can finish their assigned work dramatically faster, but depend on someone else to decide what they should do next. They have an economic incentive to conceal their newfound capacity.
+
+An organization can produce the same outcome without anyone deliberately sandbagging. Every participant can be conscientiously following procedures while collectively preventing the organization from realizing its productivity gains.
 
 **An engineer who can build ten times faster with AI but has no authority to decide what to build next can deliver exactly zero additional value.**
 
-By Tuesday, you could have learned whether a customer would catch the mistake. Instead, you’re waiting for permission to run the test. We call the cost of that wait the **coordination tax**.
+## There’s independent evidence for the gap
 
-## What happens when engineers finish early?
+A [2026 NBER working paper](https://www.nber.org/papers/w35275) studying more than 500,000 GitHub developers found that the estimated gains from autonomous coding agents diminished sharply as the researchers followed the work from coding to release.
 
-Boris Cherny, who created Claude Code at Anthropic, [describes engineers at his company](chapters/01-shipping.md) who can propose new products and take responsibility for building them. [Santiago Valdarrama writes about conversations with developers](chapters/04-incentives.md) who have to wait for someone else to assign more work. He says some hide how quickly they finish because they fear their employer will decide it needs fewer people.
+| Measure | Estimated increase |
+| --- | ---: |
+| Commits | +240% |
+| Projects | +80% |
+| Releases | +30% |
 
-Those accounts raise a question for any company buying AI coding tools. **When writing the code takes less time, what determines whether customers get a useful improvement sooner?**
+The study leaves open how much of that difference comes from bureaucracy, intentional sandbagging or other constraints.
 
-We looked at what developers release, who helps them get the work done and what employers expect engineers to decide for themselves.
+## What Anthropic hires for
 
-One clue came from 54,228 software engineer job ads that Skillenai indexed from September 1 through December 21, 2026. The phrase “zero to one,” shorthand for building something from scratch, appeared in 18% of Anthropic’s ads, 4% of OpenAI’s and 1% of the remaining ads. Building a product from scratch often involves deciding what to try first. How much of that decision belongs to the engineer? That’s the question to ask about the next Monday afternoon at your own company.
+In 54,228 software engineer ads Skillenai indexed from September 1 through December 21, 2026, Anthropic mentioned building something from zero to one **about 17 times as often** as employers outside Anthropic and OpenAI. Yet Anthropic used the word “ownership” less often than either comparison group.
+
+| Language in job descriptions | Anthropic | OpenAI | Other employers |
+| --- | ---: | ---: | ---: |
+| Zero-to-one building | 18.1% | 3.9% | 1.1% |
+| High agency | 9.4% | 1.1% | 1.0% |
+| Navigating ambiguity | 3.8% | 6.0% | 1.2% |
+| Ownership | 20.0% | 39.8% | 33.0% |
+| Postings | 160 | 284 | 53,784 |
+
+The distinction matters. An engineer can own a system for years without ever getting to decide what to build. Anthropic stands out for how often it asks about experience starting something from scratch.
+
+**AI dramatically raises the cost of withholding agency.**
 
 ## Read the report
 
-1. [When AI helps developers write more code, do they release software more often?](chapters/01-shipping.md)
-2. [Does having fewer product managers give engineers more say over what they build?](chapters/02-staffing.md)
-3. [What does Anthropic ask engineers to do in its job ads?](chapters/03-agency.md)
-4. [Why would an engineer hide the time AI saves?](chapters/04-incentives.md)
-5. [If an engineer can build ten improvements a week, why might customers still get only one?](chapters/05-capacity.md)
-6. [How can a team test whether giving engineers more authority helps customers?](chapters/06-bottlenecks.md)
+1. [The software singularity is unevenly distributed](chapters/01-shipping.md) — Cherny, Valdarrama and the empirical gap between writing and shipping software.
+2. [Who decides what gets built?](chapters/02-staffing.md) — What staffing ratios reveal about product managers, engineering managers, technical program managers and adjacent roles.
+3. [What Anthropic hires engineers to do](chapters/03-agency.md) — The job-description evidence on agency, ambiguity and zero-to-one work.
+4. [The economics of sandbagging](chapters/04-incentives.md) — Intentional withholding, procedural gatekeeping and the incentives created by organizations that separate decision-making from execution.
+5. [The coordination tax approaches 100%](chapters/05-capacity.md) — How an unchanged decision-making bottleneck can consume nearly all additional engineering capacity as coding accelerates.
+6. [Managing for the next bottleneck](chapters/06-bottlenecks.md) — What leaders can learn from Cherny’s approach to measuring delays, expanding individual ownership and automating recurring checks.

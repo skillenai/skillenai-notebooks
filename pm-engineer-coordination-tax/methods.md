@@ -40,4 +40,4 @@ The numerator counts unused capacity. The denominator counts the extra changes t
 
 ## External evidence
 
-[Chapter 1](chapters/01-shipping.md) distinguishes a first-person productivity estimate, a matched observational study and a randomized task experiment. [Chapter 4](chapters/04-incentives.md) uses a practitioner’s account to motivate hypotheses. We do not pool their results. The importer example and [capacity scenarios](chapters/05-capacity.md) are hypothetical. We have no company-level measures of employee intent, approval times, decision rights or foregone customer value.
+[Chapter 1](chapters/01-shipping.md) distinguishes a first-person productivity estimate, a matched observational study and a randomized task experiment. [Chapter 4](chapters/04-incentives.md) uses a practitioner’s account to motivate hypotheses. We do not pool their results. The [capacity scenarios](chapters/05-capacity.md) are hypothetical. We have no company-level measures of employee intent, approval times, decision rights or foregone customer value.

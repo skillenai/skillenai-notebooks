@@ -1,31 +1,18 @@
 # The economics of sandbagging
 
-An engineer who finishes a week’s work on Monday has a choice. Tell the manager now, or wait until Friday. What happens the next time she finishes early depends on how the manager responds the first time.
+If finishing a week’s work in a day gives you four days to pursue an idea you believe in, you have a reason to finish early. If it gives your boss a reason to cut the team, you have a reason to look busy until Friday.
 
-[Santiago Valdarrama describes developers](https://www.linkedin.com/posts/svpino_a-ton-of-developers-are-sandbagging-and-lying-share-7541143007396405248-FvwO/) who, in his account, can finish their assigned work in a fraction of the time they report. They depend on other people to decide what goes into the backlog. Once it’s empty, they worry that management will conclude the team needs fewer people.
+[Santiago Valdarrama calls the second response sandbagging](https://www.linkedin.com/posts/svpino_a-ton-of-developers-are-sandbagging-and-lying-share-7541143007396405248-FvwO/). His conversations with developers suggest a motive. They don’t tell us how common the behavior is.
 
-Valdarrama calls deliberately hiding that spare capacity **sandbagging**. His conversations offer a reason someone might do it. They don’t establish how common it is.
+## How an organization can sandbag unintentionally
 
-A company can also produce the same delay when every person reports their time honestly.
+An engineer reports finishing early and proposes the next project. Product wants it prioritized at the next planning meeting. Architecture wants a design review before prototyping. Security requires the same approval for a disposable experiment as for a production release.
 
-## Three ways to spend Monday afternoon
+Everyone can defend their own decision. Nobody owns the cost of the combined delay.
 
-Consider the spreadsheet problem from the introduction. A customer uploads a file containing the date **03/04/2026**. The customer means March 4. The software records April 3. The engineer wants to show the customer a preview that spells out “April 3” and asks whether that’s the right date before saving it.
+**The two kinds of sandbagging look identical in a release count. They require different remedies.**
 
-Imagine three versions of the same week.
+- When engineers hide spare capacity, examine what happened the last time someone disclosed it. Who benefited from the time saved?
+- When engineers report spare capacity and still can’t use it, identify who can authorize the next step. Which risks actually require that person’s judgment?
 
-**The engineer hides the time she saved.** The last time she finished early, her manager asked whether the team still needed two engineers. This time she keeps the original Friday deadline. Nobody hears about the date problem.
-
-**The engineer speaks up and gets stuck.** Her manager agrees the idea is worth testing. The product manager asks for examples before approving a change. Support needs permission to share customer files. The team that reviews requests for customer data meets on Friday. By the end of the week, four people have worked on the request and no customer has seen a preview.
-
-**The engineer can run a limited test.** The team has already agreed that engineers can test interface ideas with volunteers using invented data. She builds a preview on Monday and asks a customer to try it on Tuesday. A separate review is still required before the software can change any stored dates.
-
-The second team had a sound reason to protect customer files. It lost time because the process for accessing those files also blocked a test that could use invented data.
-
-## Why the distinction matters
-
-In the first two versions of the week, the manager sees the same result on Friday. The assigned work is complete and no customer has tried the preview. What the manager should do next depends on why the test never happened.
-
-In the first case, the manager needs to make early completion worth reporting. One way is to give the engineer time to pursue a customer problem she has identified and recognize her for the result. In the second case, the manager needs to spell out which decisions the engineer can make herself and which risks require review.
-
-In the third version, the customer has already tried the preview by Tuesday. Even if the customer finds it confusing, the team has learned enough to try a different design before Friday. That chance to learn is part of what the first two teams gave up.
+A review that prevents a costly mistake earns its keep. A review that routinely ends in approval after a week of waiting is a candidate for delegation or automation.
