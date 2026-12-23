@@ -1,7 +1,5 @@
 # The Coordination Tax
 
-## The story I’d tell
-
 [Boris Cherny](https://borischerny.com/ai/2026/12/21/software-singularity.html) describes a product engineer at Anthropic producing what previously required 10–100 engineers. Crucially, he attributes much of that acceleration to two things working together.
 
 - Systematically identifying and eliminating bottlenecks throughout the software development lifecycle.
