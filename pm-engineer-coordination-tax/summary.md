@@ -23,6 +23,14 @@ A [2026 NBER working paper](https://www.nber.org/papers/w35275) studying more th
 
 The study leaves open how much of that difference comes from bureaucracy, intentional sandbagging or other constraints.
 
+## How Anthropic reduced the coordination tax
+
+Anthropic is explicitly treating the coordination tax as an engineering optimization problem. On the web version of Claude, [its engineers cut the median time from first push to production](https://claude.dev/blog/our-prs-doubled-every-45-days/) from **21 hours to 8 hours** in roughly three months. The wait for approval alone fell from five hours to two.
+
+The most consequential change was who got to decide. Anthropic gave teams authority to write rules for which changes could proceed automatically and which needed a human reviewer.
+
+**The traditional organization coordinates work by requiring people to make individual decisions. The AI-native organization coordinates work by empowering people to establish the rules under which decisions can be made autonomously.**
+
 ## What Anthropic hires for
 
 In 54,228 software engineer ads Skillenai indexed from September 1 through December 21, 2026, Anthropic mentioned building something from zero to one **about 17 times as often** as employers outside Anthropic and OpenAI. Yet Anthropic used the word “ownership” less often than either comparison group.
@@ -46,4 +54,4 @@ The distinction matters. An engineer can own a system for years without ever get
 3. [What Anthropic hires engineers to do](chapters/03-agency.md) — The job-description evidence on agency, ambiguity and zero-to-one work.
 4. [The economics of sandbagging](chapters/04-incentives.md) — Intentional withholding, procedural gatekeeping and the incentives created by organizations that separate decision-making from execution.
 5. [The coordination tax approaches 100%](chapters/05-capacity.md) — How an unchanged decision-making bottleneck can consume nearly all additional engineering capacity as coding accelerates.
-6. [Managing for the next bottleneck](chapters/06-bottlenecks.md) — What leaders can learn from Cherny’s approach to measuring delays, expanding individual ownership and automating recurring checks.
+6. [Managing for the next bottleneck](chapters/06-bottlenecks.md) — How Anthropic reduced approval delays, delegated review policy to teams and tracked quality as the volume of changes grew.
